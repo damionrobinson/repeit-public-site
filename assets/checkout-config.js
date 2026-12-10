@@ -10,10 +10,10 @@
 //   Yearly card.
 // - PAY_ONCE_PRICE_ID: the one-time "Pay once: keep it for good, 5 years of
 //   updates, up to 3 devices" price (pri_...), £119 · €135 · $149 (founder,
-//   23 Nov 2026). It must also be listed in REPEAT_PAY_ONCE_PRICE_IDS on the
+//   23 Nov 2026). It must also be listed in REPEIT_PAY_ONCE_PRICE_IDS on the
 //   licence server, or buyers get a 1-year key. Empty until the founder creates
 //   it in Paddle: the Pay once card then shows "coming soon" and opens nothing.
-// - LICENCE_SERVER_URL: where repeat-licence-server runs, with a trailing slash.
+// - LICENCE_SERVER_URL: where repeit-licence-server runs, with a trailing slash.
 //   thanks.html reads GET /purchase?transaction_id=... from it.
 //
 // The old "Lifetime" price (pri_01m77fq4e6nm2pjrm139he5x3f, £99) must no longer
@@ -28,7 +28,7 @@
 // LIVE ones (product "Repeit licence", pro_01m84dz4b244cqajepfm8rxx17). The
 // sandbox values used by tools/site-check/home-buy are in
 // tools/site-check/checkout-config.sandbox.js.
-window.REPEAT_CHECKOUT = {
+window.REPEIT_CHECKOUT = {
   PADDLE_ENV: 'production',
   PADDLE_CLIENT_TOKEN: 'live_88f9dbe6970f9917522ddba9fbe',
   LICENCE_PRICE_ID: 'pri_01m84e6x8hkydgdywj6ppbwm6c',

@@ -10,7 +10,7 @@ A one-page static site: `index.html` plus `assets/` copied from the brand site k
 ## Hosting (free)
 
 **GitHub Pages (recommended for now).**
-1. Create a new **public** repo, e.g. `repeit-site`. Pages on a private repo needs a paid plan, and `repeat.app` should stay private.
+1. Create a new **public** repo, e.g. `repeit-site`. Pages on a private repo needs a paid plan, and `repeit.app` should stay private.
 2. Copy this folder's contents to the repo root and push.
 3. Go to Settings › Pages › Deploy from branch › `main` / root.
 4. For the domain: add a `CNAME` file containing `repeit.com`, then at the registrar point `A` records to `185.199.108.153`, `.109.153`, `.110.153` and `.111.153`, and `www` as a CNAME to `<user>.github.io`. Tick "Enforce HTTPS" once the certificate is issued.

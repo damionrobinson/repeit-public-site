@@ -7,7 +7,7 @@
 // yet, or Paddle's script didn't load), the click does what it would have
 // done anyway: a link still goes to its href (the pricing page).
 (function () {
-  var cfg = window.REPEAT_CHECKOUT || {};
+  var cfg = window.REPEIT_CHECKOUT || {};
   var prices = { yearly: cfg.LICENCE_PRICE_ID, once: cfg.PAY_ONCE_PRICE_ID };
   var ready = false;
   var onError = function () {};

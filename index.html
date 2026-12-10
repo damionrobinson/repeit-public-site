@@ -17,7 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/play/play.css?v=5">
+<link rel="stylesheet" href="assets/play/play.css?v=8">
+<link rel="stylesheet" href="assets/play/business.css?v=2">
 </head>
 <body>
 
@@ -31,7 +32,7 @@
     <a href="features.html">Features</a>
     <a href="#talk" data-goto="0">How it works</a>
     <a href="#hunt" id="hunt-link">Typo hunt</a>
-    <a href="#pricing" data-goto="4">Pricing</a>
+    <a href="#pricing" data-goto="5">Pricing</a>
     <a href="install.html">Install help</a>
     <a class="menu-only" href="#beta">Get started — it’s free</a>
   </nav>
@@ -81,7 +82,7 @@
       <p class="lede">Talk instead of type. Fix what you wrote. Your words, not AI’s.</p>
       <a class="btn" href="#beta">Get started — it’s free</a>
       <p class="say">Say “repeat”. Spell it repe-i-t.</p>
-      <div class="platforms" aria-label="Platforms"><span class="now">Mac · now</span><span>Windows · soon</span><span>iPhone · soon</span><span>Android · soon</span></div>
+      <div class="platforms" aria-label="Platforms"><span class="now">Mac · now</span><span class="now">Windows · now</span><span>iPhone · soon</span><span>Android · soon</span></div>
       <div class="local" role="note">
         <svg viewBox="0 0 16 18" aria-hidden="true"><rect x="2" y="8" width="12" height="9" rx="2"/><path d="M5 8V5.5a3 3 0 0 1 6 0V8"/></svg>
         <span><b>Your words and voice stay on your device.</b> No account. We never see what you write or say. Pick Claude or ChatGPT for a rewrite and that text goes to them, only when you ask.</span>
@@ -89,7 +90,7 @@
     </div>
   </section>
 
-  <!-- PINNED STAGE: sections 01–05 swap in place -->
+  <!-- PINNED STAGE: sections 01–06 swap in place -->
   <section class="stage" id="stage" aria-label="How Repeit works">
     <div class="bar mono" aria-hidden="true"><span class="num"><b id="bar-num">01</b><span>/</span><span id="bar-label">Talk</span></span><span class="right" id="bar-right">Hold · speak · let go</span></div>
     <aside class="ruler mono" aria-label="Sections">
@@ -98,8 +99,9 @@
       <a href="#talk" data-goto="0">01 Talk<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
       <a href="#fix" data-goto="1">02 Fix<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
       <a href="#meaning" data-goto="2">03 Keep your meaning<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
-      <a href="#everywhere" data-goto="3">04 Everywhere<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
-      <a href="#pricing" data-goto="4">05 Pricing<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
+      <a href="#made" data-goto="3">04 Made for how you think<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
+      <a href="#everywhere" data-goto="4">05 Everywhere<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
+      <a href="#pricing" data-goto="5">06 Pricing<svg class="tick" viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></a>
     </aside>
 
     <article class="panel" id="talk" data-num="01" data-label="Talk" data-right="Hold · speak · let go">
@@ -145,27 +147,42 @@
       </div>
     </article>
 
-    <article class="panel" id="everywhere" data-num="04" data-label="Everywhere" data-right="Mac now · more soon">
+    <article class="panel made" id="made" data-num="04" data-label="Made for how you think" data-right="Built because we needed it">
+      <div class="copy">
+        <h2 data-wrong="Made fro how you thnik." data-right="Made for how you think.">Made for how you think.</h2>
+        <p>I’m dyslexic, and I was tired of paying for writing tools that sent my words away to be checked. So we built what we needed: it reads your words back, finds the word you meant from how it sounds, and stays quiet until you pause. All on your own device.</p>
+      </div>
+      <div class="minis">
+        <div class="mini"><span class="t free">Free</span><h3>Spelling by sound</h3><p>Spell a word the way it sounds and the word you meant is on the card. It suggests it; it never swaps it on its own.</p></div>
+        <div class="mini"><span class="t lic">With a licence</span><h3>Read aloud</h3><p>Select any text and hear it read back, on your device. Press ⌃⌥S on Mac or Ctrl+Alt+S on Windows, or the speaker on the card.</p></div>
+        <div class="mini"><span class="t lic">With a licence</span><h3>Calm mode</h3><p>No pop-ups while you write. Pause at the end of a paragraph and it shows what to look at, one at a time.</p></div>
+        <div class="mini"><span class="t lic">With a licence</span><h3>Learns your fixes</h3><p>Pick a fix once and it comes first next time. Turn one down three times and it stops asking. See it all on the Teach screen.</p></div>
+        <div class="mini"><span class="t free">Free</span><h3>Your text, your way</h3><p>Text size, three fonts and five colour choices for Repeit’s own screens and cards.</p></div>
+        <div class="mini"><span class="t lic">With a licence</span><h3>Keyboard and screen reader</h3><p>Go to a card with one shortcut (⌃⌥K on Mac), move with Tab, close with Esc. Every button is named for VoiceOver and Narrator.</p></div>
+      </div>
+    </article>
+
+    <article class="panel" id="everywhere" data-num="05" data-label="Everywhere" data-right="Mac and Windows now">
       <div class="copy wide">
         <h2 data-wrong="Evreywhere you tpye." data-right="Everywhere you type.">Everywhere you type.</h2>
-        <p>Mail, Slack, Teams, Notes, Word, Chrome and most text boxes. Not code editors, terminals or Google Docs yet. Mac first, then everything else.</p>
+        <p>Mail, Slack, Teams, Notes, Word, Chrome and most text boxes. Not code editors, terminals or Google Docs yet. Mac and Windows now, then iPhone and Android.</p>
       </div>
       <div class="plats wide">
         <div class="plat now" tabindex="0"><div class="card"><div class="face front"><span class="mono">Free now</span><h3>Mac</h3><span>Download it today</span></div><div class="face back"><p>Works offline. No account. Go on.</p><a class="btn small" href="#beta">Get it</a></div></div></div>
-        <div class="plat" tabindex="0"><div class="card"><div class="face front"><span class="mono">Coming soon</span><h3>Windows</h3><span></span></div><div class="face back"><span class="mono">Coming soon</span><p>Probably spelled correctly.</p></div></div></div>
+        <div class="plat now" tabindex="0"><div class="card"><div class="face front"><span class="mono">Free now</span><h3>Windows</h3><span>Windows 11</span></div><div class="face back"><p>Probably spelled correctly. Go on.</p><a class="btn small" href="#beta">Get it</a></div></div></div>
         <div class="plat" tabindex="0"><div class="card"><div class="face front"><span class="mono">Coming soon</span><h3>iPhone</h3><span></span></div><div class="face back"><span class="mono">Coming soon</span><p>Thumbs make typos too.</p></div></div></div>
         <div class="plat" tabindex="0"><div class="card"><div class="face front"><span class="mono">Coming soon</span><h3>Android</h3><span></span></div><div class="face back"><span class="mono">Coming soon</span><p>Autocorrect, but nicer.</p></div></div></div>
       </div>
     </article>
 
-    <article class="panel" id="pricing" data-num="05" data-label="Pricing" data-right="No subscription traps">
+    <article class="panel" id="pricing" data-num="06" data-label="Pricing" data-right="No subscription traps">
       <div class="copy wide">
         <h2 data-wrong="Simpel pricnig." data-right="Simple pricing.">Simple pricing.</h2>
       </div>
       <div class="wide">
         <div class="plans three">
-          <div class="plan"><span class="mono">Free</span><span class="price">£0</span><ul><li>Dictation, forever</li><li>Spelling underlines</li><li>The Today page</li><li>30-day trial of everything</li></ul><a class="btn alt" href="#beta">Get started — it’s free</a></div>
-          <div class="plan lic"><span class="mono">Yearly</span><span class="price">£39/yr</span><ul><li>Auto-fix, proofread, rewrite, voice edits</li><li>Fix all and the AI grammar check</li><li>Up to 3 devices · 14-day refund</li></ul><a class="btn" id="buy" href="buy.html" data-checkout="yearly">Buy a licence</a></div>
+          <div class="plan"><span class="mono">Free</span><span class="price">£0</span><ul><li>Dictation, forever</li><li>Spelling underlines, and spelling by sound</li><li>The Today page</li><li>30-day trial of everything</li></ul><a class="btn alt" href="#beta">Get started — it’s free</a></div>
+          <div class="plan lic"><span class="mono">Yearly</span><span class="price">£39/yr</span><ul><li>Auto-fix, proofread, rewrite, voice edits</li><li>Read aloud, calm mode, learns your fixes</li><li>Fix all and the AI grammar check</li><li>Up to 3 devices · 14-day refund</li></ul><a class="btn" id="buy" href="buy.html" data-checkout="yearly">Buy a licence</a></div>
           <div class="plan once"><span class="mono">Pay once</span><span class="price">£119</span><ul><li>Everything in Yearly, yours to keep</li><li>Every update for 3 years</li><li>Up to 3 devices · 14-day refund</li></ul><a class="btn alt" href="buy.html" data-checkout="once">Pay once</a></div>
           <span class="sticker" aria-hidden="true">No typos in the price</span>
         </div>
@@ -175,13 +192,46 @@
     </article>
   </section>
 
+  <!-- BUSINESS: seat calculator, straight after the plans -->
+  <section class="biz-wrap" id="business" aria-labelledby="biz-title">
+    <div class="biz">
+      <div class="copy">
+        <span class="mono">Business · £79 per person a year</span>
+        <h2 id="biz-title">Repeit for your whole team.</h2>
+        <p>For charities, schools and workplaces. Everyone gets everything in Yearly, on one invoice from us.</p>
+        <ul>
+          <li>One invoice for your organisation</li>
+          <li>Named seats you can move to someone new</li>
+          <li>IT can keep all AI on the device</li>
+          <li>3 devices per person</li>
+        </ul>
+      </div>
+      <div class="calc" data-biz-calc>
+        <label for="seats-home">How many people?</label>
+        <div class="step">
+          <button class="minus" type="button" aria-label="One fewer person">−</button>
+          <input class="seats" id="seats-home" type="number" inputmode="numeric" min="1" max="100" value="10">
+          <button class="plus" type="button" aria-label="One more person">+</button>
+        </div>
+        <input type="range" min="1" max="100" value="10" aria-label="How many people, from 1 to 100">
+        <div class="ends" aria-hidden="true"><span>1</span><span>100</span></div>
+        <div class="total" aria-live="polite">£790 a year</div>
+        <p class="sum">10 people × £79 · about £1.52 per person a week</p>
+        <a class="btn cta" href="mailto:support@repeit.com?subject=Repeit%20Business%3A%2010%20seats">Email us for 10 seats</a>
+        <p class="more">Priced in pounds; the invoice is in your own currency. More than 100 people? Email <a href="mailto:support@repeit.com">support@repeit.com</a> and we’ll talk.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- BETA -->
   <section class="beta" id="beta">
     <h2>Be one of the first<br>to mistype with us.</h2>
-    <p>Leave your email and get Repeit free for Mac (Apple silicon, macOS 13 or later). We only write when there’s a new build. Windows, iPhone and Android are on the way.</p>
+    <p>Leave your email and get Repeit free for Mac (Apple silicon, macOS 13 or later) or Windows 11. We only write when there’s a new build. iPhone and Android are on the way.</p>
     <form id="beta-form" novalidate>
       <label class="sr" for="email">Email</label>
       <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label class="sr" for="device">Your computer</label>
+      <select id="device" name="device"><option value="mac">Mac</option><option value="windows">Windows</option></select>
       <button class="btn" type="submit">Get started — it’s free</button>
     </form>
     <div id="thanks" role="status">
@@ -196,7 +246,7 @@
 <footer>
   <span class="made">Made with <span class="typo hunt" data-fix="typos" tabindex="0" role="button" aria-label="Fix the typo: typso"><span class="w" aria-hidden="true">typso</span></span>, fixed with Repeit.</span>
   <span class="company">© 2026 Design Definition Limited · Company 15183622, registered in England and Wales · 27 Old Gloucester Street, London WC1N 3AX</span>
-  <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
+  <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -210,5 +260,6 @@
 <script src="assets/consent.js?v=3"></script>
 <script src="assets/play/play.js?v=3"></script>
 <script src="assets/play/menu.js"></script>
+<script src="assets/play/business.js?v=1"></script>
 </body>
 </html>

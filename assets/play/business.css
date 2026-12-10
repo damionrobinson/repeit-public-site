@@ -1,0 +1,38 @@
+/* Business seat calculator, under the plans on Home and Pricing (Figma page
+   "Website — Built for how you think", frames 262:93 and 262:132; founder
+   approved 9 Dec 2026). £79 per person a year, invoiced by us. No VAT is
+   added: the company isn't VAT registered (founder, 9 Dec). */
+.biz-wrap { padding: 72px 120px 96px; background: var(--bg); }
+.biz { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center;
+  background: var(--warn-soft); border: 2px solid var(--ink); border-radius: 24px; box-shadow: 8px 8px 0 var(--shadow); padding: 40px; }
+.biz .mono { color: var(--ink); font-weight: 700; }
+.biz h2 { font: 800 clamp(32px, 3.6vw, 48px)/1.05 var(--display); letter-spacing: -.02em; margin: 12px 0 14px; }
+.biz .copy p { margin: 0 0 18px; color: var(--ink); font-size: 18px; max-width: 46ch; }
+.biz ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 16px; }
+.biz li { position: relative; padding-left: 28px; }
+.biz li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; }
+.calc { background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.calc label { font-weight: 700; font-size: 17px; }
+.calc .step { display: flex; align-items: center; gap: 12px; }
+.calc .step button { width: 48px; height: 48px; border-radius: 12px; border: 2px solid var(--ink); background: var(--surface); color: var(--ink);
+  font: 800 24px/1 var(--display); cursor: pointer; box-shadow: 3px 3px 0 var(--shadow); }
+.calc .step button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow); }
+.calc .step button:disabled { opacity: .4; cursor: not-allowed; }
+.calc .step input { width: 96px; height: 48px; text-align: center; border: 2px solid var(--ink); border-radius: 12px; background: var(--bg); color: var(--ink);
+  font: 800 26px/1 var(--display); -moz-appearance: textfield; }
+.calc .step input::-webkit-outer-spin-button, .calc .step input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.calc input[type=range] { width: 100%; accent-color: var(--ink); margin: 4px 0 0; }
+.calc .ends { display: flex; justify-content: space-between; color: var(--muted); font: 700 11px/1 var(--mono); letter-spacing: .08em; }
+.calc .total { font: 800 clamp(36px, 4vw, 52px)/1 var(--display); letter-spacing: -.03em; margin-top: 6px; }
+.calc .sum { color: var(--muted); font-size: 15px; margin: -4px 0 4px; }
+.calc .btn { width: 100%; }
+.calc .more { margin: 0; color: var(--muted); font-size: 14px; }
+.calc .more a { color: var(--ink); }
+@media (max-width: 900px) {
+  .biz-wrap { padding: 48px 16px 56px; }
+  .biz { grid-template-columns: 1fr; gap: 24px; padding: 22px; box-shadow: 5px 5px 0 var(--shadow); border-radius: 18px; }
+  .calc { padding: 20px; }
+}
+/* On the Buy page the section sits inside main.page, which has its own side padding. */
+.page .biz-wrap { padding: 56px 0 24px; background: none; }
+.feat h3:first-child { padding-right: 0; } /* cards with no Free/licence tag (business page) */

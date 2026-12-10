@@ -18,9 +18,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/play/play.css?v=5">
+<link rel="stylesheet" href="assets/play/play.css?v=8">
 <link rel="stylesheet" href="assets/play/about.css?v=2">
 <link rel="stylesheet" href="assets/play/pages.css?v=2">
+<link rel="stylesheet" href="assets/play/business.css?v=2">
 </head>
 <body>
 
@@ -47,7 +48,7 @@
 
   <section class="buy-hero" aria-labelledby="buy-title">
     <h1 class="big" id="buy-title" data-wrong="One key. Three devcies.">One key. Three devices.</h1>
-    <p class="lead">Dictation, spelling underlines and the Today page are free for good. A Repeit™ licence adds auto-fix for obvious typos, Proofread and rewrite, Fix all, the AI grammar check and Notes rewrite. Try all of it free for 30 days first.</p>
+    <p class="lead">Dictation, spelling underlines and the Today page are free for good. A Repeit™ licence adds auto-fix for obvious typos, Proofread and rewrite, Fix all, the AI grammar check, Notes rewrite, read aloud, calm mode, learning from your fixes, and keyboard and screen reader support. Try all of it free for 30 days first.</p>
 
     <div class="tiers">
       <section class="tier" aria-labelledby="t-free">
@@ -55,7 +56,8 @@
         <span class="price">£0</span>
         <ul>
           <li>Dictation in any app</li>
-          <li>Spelling underlines</li>
+          <li>Spelling underlines, and spelling by sound</li>
+          <li>Text size, fonts and colours</li>
           <li>The Today page</li>
           <li>30-day trial of everything</li>
         </ul>
@@ -71,6 +73,8 @@
         <ul>
           <li>Auto-fix for obvious typos</li>
           <li>Proofread, rewrite, Fix all and the AI grammar check</li>
+          <li>Read aloud, calm mode, learns your fixes</li>
+          <li>Keyboard and screen reader support for the cards</li>
           <li>Notes rewrite</li>
         </ul>
         <span class="terms">3 devices · 14-day refund</span>
@@ -94,14 +98,44 @@
 
     <p class="buy-status" id="status" role="status">Loading checkout…</p>
     <p class="why-once"><b>Why pay once?</b> Repeit runs on your device, so there are no cloud bills to pass on. Pay once costs about half of one year of Grammarly Pro and Wispr Flow together (annual plans), and it’s yours to keep.</p>
-    <p class="buy-fine">UK and EU prices include VAT. Checkout shows your local price and any tax before you pay. Payment is handled by Paddle, our reseller, who asks for your email to send the receipt and your key. No account. We keep your key and a one-way code for each device it’s on (3 devices per key).</p>
+    <p class="buy-fine">UK and EU prices include VAT. Checkout shows your local price and any tax before you pay. Payment is handled by Paddle, our reseller, who asks for your email to send the receipt and your key. No account. We keep your key and a one-way code for each device it’s on (3 devices per key). Business is £79 per person a year, invoiced by us: email <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
+  </section>
+
+  <section class="biz-wrap" id="business" aria-labelledby="biz-title">
+    <div class="biz">
+      <div class="copy">
+        <span class="mono">Business · £79 per person a year</span>
+        <h2 id="biz-title">Repeit for your whole team.</h2>
+        <p>For charities, schools and workplaces. Everyone gets everything in Yearly, on one invoice from us.</p>
+        <ul>
+          <li>One invoice for your organisation</li>
+          <li>Named seats you can move to someone new</li>
+          <li>IT can keep all AI on the device</li>
+          <li>3 devices per person</li>
+        </ul>
+      </div>
+      <div class="calc" data-biz-calc>
+        <label for="seats-buy">How many people?</label>
+        <div class="step">
+          <button class="minus" type="button" aria-label="One fewer person">−</button>
+          <input class="seats" id="seats-buy" type="number" inputmode="numeric" min="1" max="100" value="10">
+          <button class="plus" type="button" aria-label="One more person">+</button>
+        </div>
+        <input type="range" min="1" max="100" value="10" aria-label="How many people, from 1 to 100">
+        <div class="ends" aria-hidden="true"><span>1</span><span>100</span></div>
+        <div class="total" aria-live="polite">£790 a year</div>
+        <p class="sum">10 people × £79 · about £1.52 per person a week</p>
+        <a class="btn cta" href="mailto:support@repeit.com?subject=Repeit%20Business%3A%2010%20seats">Email us for 10 seats</a>
+        <p class="more">Priced in pounds; the invoice is in your own currency. More than 100 people? Email <a href="mailto:support@repeit.com">support@repeit.com</a> and we’ll talk.</p>
+      </div>
+    </div>
   </section>
 
   <section class="sec" aria-labelledby="faq-title">
     <div class="sec-bar mono"><b>FAQ</b> / Before you buy <span class="right">Short answers</span></div>
     <h2 class="big" id="faq-title" data-wrong="Good questoins.">Good questions.</h2>
     <div class="faq">
-      <details ><summary>What’s free, for good?</summary><p>Dictation, spelling underlines and the Today page. No trial clock on those.</p></details>
+      <details ><summary>What’s free, for good?</summary><p>Dictation, spelling underlines (spelling by sound included), the Today page, and the text size, font and colour settings. No trial clock on those.</p></details>
       <details ><summary>What happens after a year on Yearly?</summary><p>A Yearly licence doesn’t renew by itself. When it ends, the paid features switch off. Dictation, spelling underlines and Today keep working. Buy a new licence any time to switch the paid features back on.</p></details>
       <details ><summary>What does Pay once include?</summary><p>Keep Repeit with its writing help for good. You get every update to your plan for 3 years. After that, everything you have keeps working, and you can renew updates if you want the newest version. New plans or add-ons we bring out later, such as a Pro plan, are sold separately.</p></details>
       <details ><summary>Can I reinstall or switch devices?</summary><p>Reinstalling on the same device never uses up a slot. One key covers 3 different devices.</p></details>
@@ -113,7 +147,7 @@
 <footer>
   <span class="made">Made with typos, fixed with Repeit.</span>
   <span class="company">© 2026 Design Definition Limited · Company 15183622, registered in England and Wales · 27 Old Gloucester Street, London WC1N 3AX</span>
-  <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
+  <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
 </footer>
 
 
@@ -144,5 +178,6 @@
 <script src="assets/consent.js?v=3"></script>
 <script src="assets/play/about.js?v=2"></script>
 <script src="assets/play/menu.js"></script>
+<script src="assets/play/business.js?v=1"></script>
 </body>
 </html>
