@@ -43,9 +43,43 @@
     if (open(el.getAttribute('data-checkout'))) e.preventDefault();
   });
 
+  // Brief 62: an extra device for a key the person already has. The page
+  // first asks the licence server what that key can take (the key goes in
+  // the body, never the address), then opens Paddle with the key attached
+  // as custom data, so the server adds the device to that key.
+  var extraPrices = { yearly: cfg.EXTRA_DEVICE_YEARLY_PRICE_ID, pay_once: cfg.EXTRA_DEVICE_PAY_ONCE_PRICE_ID };
+  var canAddDevices = function () { return ready && !!(extraPrices.yearly || extraPrices.pay_once); };
+  var checkKey = function (key) {
+    // text/plain keeps this a simple request: no preflight.
+    return fetch(cfg.LICENCE_SERVER_URL + 'extra-device', {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ key: key })
+    }).then(function (r) {
+      if (r.status === 404) return { error: 'unknown' };
+      if (r.status === 403) return { error: 'revoked' };
+      if (!r.ok) return { error: 'server' };
+      return r.json();
+    }, function () { return { error: 'server' }; });
+  };
+  // `qty`: how many devices to add (1 to 100, the prices' range).
+  var openExtra = function (key, extra, qty) {
+    if (!ready || !extraPrices[extra]) return false;
+    qty = Math.max(1, Math.min(100, parseInt(qty, 10) || 1));
+    Paddle.Checkout.open({
+      items: [{ priceId: extraPrices[extra], quantity: qty }],
+      customData: { licence_key: key },
+      settings: { variant: 'one-page' }
+    });
+    return true;
+  };
+
   window.RepeitCheckout = {
     canOpen: canOpen,
     open: open,
+    canAddDevices: canAddDevices,
+    checkKey: checkKey,
+    openExtra: openExtra,
     onError: function (fn) { onError = fn; }
   };
 })();

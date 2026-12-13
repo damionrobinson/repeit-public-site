@@ -36,3 +36,16 @@
 /* On the Buy page the section sits inside main.page, which has its own side padding. */
 .page .biz-wrap { padding: 56px 0 24px; background: none; }
 .feat h3:first-child { padding-right: 0; } /* cards with no Free/licence tag (business page) */
+/* Add a device (brief 62; Figma "Website + app — Extra devices", approved 13 Dec 2026):
+   the same block as Business, on white, with a key field and Check button. */
+.biz.add { background: var(--surface); }
+.add .keyrow { display: flex; gap: 10px; }
+.add .keyrow input { flex: 1; min-width: 0; height: 52px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 10px; background: var(--surface); color: var(--ink);
+  font: 400 18px/1 var(--mono); letter-spacing: .02em; }
+.add .keyrow .btn { width: auto; flex: none; }
+.add #add-result { display: flex; flex-direction: column; gap: 14px; }
+.add #add-result[hidden] { display: none; }
+.add #add-msg:empty { display: none; }
+.page .add-wrap { padding-top: 24px; }
+.biz.add > * { min-width: 0; }
+.add .keyrow input { width: 100%; }

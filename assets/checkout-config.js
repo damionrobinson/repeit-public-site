@@ -13,6 +13,13 @@
 //   23 Nov 2026). It must also be listed in REPEIT_PAY_ONCE_PRICE_IDS on the
 //   licence server, or buyers get a 1-year key. Empty until the founder creates
 //   it in Paddle: the Pay once card then shows "coming soon" and opens nothing.
+// - EXTRA_DEVICE_YEARLY_PRICE_ID / EXTRA_DEVICE_PAY_ONCE_PRICE_ID: the one-time
+//   "Extra device" prices (brief 62, founder 13 Dec 2026): £10 for a Yearly key,
+//   £29 for a Pay once key. Each must also be listed on the licence server
+//   (REPEIT_EXTRA_DEVICE_YEARLY_PRICE_IDS / _PAY_ONCE_PRICE_IDS), and the server
+//   must be deployed BEFORE these are filled in: an older server mints a free
+//   Yearly key for any price it doesn't know. Empty: "Add a device" says
+//   "coming soon" and opens nothing.
 // - LICENCE_SERVER_URL: where repeit-licence-server runs, with a trailing slash.
 //   thanks.html reads GET /purchase?transaction_id=... from it.
 //
@@ -33,5 +40,7 @@ window.REPEIT_CHECKOUT = {
   PADDLE_CLIENT_TOKEN: 'live_88f9dbe6970f9917522ddba9fbe',
   LICENCE_PRICE_ID: 'pri_01m84e6x8hkydgdywj6ppbwm6c',
   PAY_ONCE_PRICE_ID: 'pri_01m84ed8xx2hrqxsd6kp08hx0s',
+  EXTRA_DEVICE_YEARLY_PRICE_ID: 'pri_01m9q8wgphdzwpq1rzvm7yjeam',
+  EXTRA_DEVICE_PAY_ONCE_PRICE_ID: 'pri_01m9q8wgvqma68300yzsbsz6xq',
   LICENCE_SERVER_URL: 'https://licence.repeit.com/'
 };

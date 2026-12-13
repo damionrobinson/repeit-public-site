@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="assets/play/play.css?v=8">
 <link rel="stylesheet" href="assets/play/about.css?v=2">
 <link rel="stylesheet" href="assets/play/pages.css?v=2">
-<link rel="stylesheet" href="assets/play/business.css?v=2">
+<link rel="stylesheet" href="assets/play/business.css?v=4">
 </head>
 <body>
 
@@ -76,7 +76,7 @@
           <li>Keyboard and screen reader support for the cards</li>
           <li>Notes rewrite</li>
         </ul>
-        <span class="terms">3 devices · 14-day refund</span>
+        <span class="terms">Up to 3 devices, or add more for £10 each · 14-day refund</span>
         <button class="btn" id="buy-yearly" type="button" disabled>Buy Yearly</button>
         <p class="soon" id="yearly-note"></p>
       </section>
@@ -90,7 +90,7 @@
           <li><b>Every update for 4 years</b></li>
           <li>Costs less than 4 years of Yearly (£156)</li>
         </ul>
-        <span class="terms">3 devices · no subscription · 14-day refund</span>
+        <span class="terms">Up to 3 devices, or add more for £29 each · no subscription · 14-day refund</span>
         <button class="btn alt" id="buy-once" type="button" disabled>Pay once</button>
         <p class="soon"></p>
       </section>
@@ -98,7 +98,7 @@
 
     <p class="buy-status" id="status" role="status">Loading checkout…</p>
     <p class="why-once"><b>Why pay once?</b> Repeit runs on your device, so there are no cloud bills to pass on. Pay once costs about half of one year of Grammarly Pro and Wispr Flow together (annual plans), and it’s yours to keep.</p>
-    <p class="buy-fine">UK and EU prices include VAT. Checkout shows your local price and any tax before you pay. Payment is handled by Paddle, our reseller, who asks for your email to send the receipt and your key. No account. We keep your key and a one-way code for each device it’s on (3 devices per key). Business is £79 per person a year, invoiced by us: email <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
+    <p class="buy-fine">UK and EU prices include VAT. Checkout shows your local price and any tax before you pay. Payment is handled by Paddle, our reseller, who asks for your email to send the receipt and your key. No account. We keep your key and a one-way code for each device it’s on (3 devices per key; add as many more as you need). Business is £79 per person a year, invoiced by us: email <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
   </section>
 
   <section class="biz-wrap" id="business" aria-labelledby="biz-title">
@@ -131,6 +131,44 @@
     </div>
   </section>
 
+  <section class="biz-wrap add-wrap" id="add-device" aria-labelledby="add-title">
+    <div class="biz add">
+      <div class="copy">
+        <span class="mono">Add a device · for a key you already have</span>
+        <h2 id="add-title">Need more devices?</h2>
+        <p>Every key covers 3 devices. Add as many more as you need to the key you already have, instead of buying a second key.</p>
+        <ul>
+          <li>£10 a device for a Yearly key, until its year ends</li>
+          <li>£29 a device, once, for a Pay once key</li>
+          <li>Pick 1 device or 20: pay once for all of them</li>
+          <li>14-day refund, like every plan</li>
+        </ul>
+      </div>
+      <form class="calc" id="add-form" novalidate>
+        <label for="add-key">Your licence key</label>
+        <div class="keyrow">
+          <input id="add-key" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH-JKLM-NPQR" required>
+          <button class="btn alt" id="add-check" type="submit">Check</button>
+        </div>
+        <div id="add-result" hidden>
+          <label for="add-qty">How many devices to add?</label>
+          <div class="step">
+            <button class="minus" id="add-minus" type="button" aria-label="One fewer device">−</button>
+            <input class="seats" id="add-qty" type="number" inputmode="numeric" min="1" max="100" value="1">
+            <button class="plus" id="add-plus" type="button" aria-label="One more device">+</button>
+          </div>
+          <input type="range" id="add-slider" min="1" max="20" value="1" aria-label="How many devices to add, from 1 to 20">
+          <div class="ends" aria-hidden="true"><span>1</span><span>20</span></div>
+          <div class="total" id="add-price" aria-live="polite"></div>
+          <p class="sum" id="add-sum"></p>
+          <button class="btn cta" id="add-buy" type="button"></button>
+        </div>
+        <p class="sum" id="add-msg" role="status"></p>
+        <p class="more">It’s in your licence email. We check it first, so you only pay for a device we can add. Business seats: email <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
+      </form>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="faq-title">
     <div class="sec-bar mono"><b>FAQ</b> / Before you buy <span class="right">Short answers</span></div>
     <h2 class="big" id="faq-title" data-wrong="Good questoins.">Good questions.</h2>
@@ -138,7 +176,7 @@
       <details ><summary>What’s free, for good?</summary><p>Dictation, spelling underlines (spelling by sound included), the Today page, and the text size, font and colour settings. No trial clock on those.</p></details>
       <details ><summary>What happens after a year on Yearly?</summary><p>A Yearly licence doesn’t renew by itself. When it ends, the paid features switch off. Dictation, spelling underlines and Today keep working. Buy a new licence any time to switch the paid features back on.</p></details>
       <details ><summary>What does Pay once include?</summary><p>Keep Repeit with its writing help for good. You get every update to your plan for 4 years, and it costs less than 4 years of Yearly. After that, everything you have keeps working, and you can renew updates if you want the newest version. New plans or add-ons we bring out later, such as a Pro plan, are sold separately.</p></details>
-      <details ><summary>Can I reinstall or switch devices?</summary><p>Reinstalling on the same device never uses up a slot. One key covers 3 different devices.</p></details>
+      <details ><summary>Can I use more than 3 devices?</summary><p>Reinstalling on the same device never uses up a slot. One key covers 3 different devices. Need more? <a href="#add-device">Add as many as you need to your key</a>: £10 each with Yearly (until its year ends), £29 each with Pay once.</p></details>
       <details ><summary>Does my writing go to your servers?</summary><p>No. Words and voice are processed on your device, unless you choose Claude or ChatGPT for a rewrite and ask for one. We only see counts like words dictated, and you can turn that off.</p></details>
     </div>
   </section>
@@ -151,9 +189,9 @@
 </footer>
 
 
-<script src="assets/checkout-config.js?v=4"></script>
+<script src="assets/checkout-config.js?v=5"></script>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script src="assets/checkout.js?v=4"></script>
+<script src="assets/checkout.js?v=6"></script>
 <script>
   // Each card opens its own Paddle checkout (assets/checkout.js). Pay once
   // stays "coming soon" until PAY_ONCE_PRICE_ID is set in
@@ -173,6 +211,59 @@
     yearly.setAttribute('data-checkout', 'yearly');
     if (co.canOpen('once')) { once.disabled = false; once.setAttribute('data-checkout', 'once'); }
     status.textContent = '';
+  })();
+</script>
+<script>
+  // Brief 62: add devices to a key the person already has, as many as they
+  // like (founder, 13 Dec 2026: a slider and a number box, then checkout).
+  // The key is checked with the licence server first (in the request body,
+  // never the address); only a key that can take more gets the picker.
+  (function () {
+    var co = window.RepeitCheckout;
+    var MAX = 100; // most in one purchase: the Paddle prices allow 1 to 100
+    var $ = function (id) { return document.getElementById(id); };
+    var form = $('add-form'), input = $('add-key'), check = $('add-check'), result = $('add-result');
+    var qtyBox = $('add-qty'), slider = $('add-slider'), minus = $('add-minus'), plus = $('add-plus');
+    var price = $('add-price'), sum = $('add-sum'), buy = $('add-buy'), msg = $('add-msg');
+    var checked = null, qty = 1;
+    var show = function (text) { result.hidden = true; msg.textContent = text; };
+    var devices = function (n) { return n + (n === 1 ? ' device' : ' devices'); };
+    var render = function () {
+      if (!checked) return;
+      var yearly = checked.extra === 'yearly', each = yearly ? 10 : 29;
+      qtyBox.value = qty;
+      slider.value = Math.min(qty, 20);
+      minus.disabled = qty <= 1; plus.disabled = qty >= MAX;
+      price.textContent = '£' + qty * each;
+      sum.textContent = devices(qty) + ' × £' + each + ' · ' + (yearly ? 'Yearly key, so they last until your key’s year ends.' : 'Pay once key, with the same updates.') + ' Your key will work on up to ' + (checked.limit + qty) + ' devices.';
+      buy.textContent = 'Add ' + devices(qty) + ' for £' + qty * each;
+    };
+    var setQty = function (n) { n = parseInt(n, 10); qty = isNaN(n) ? 1 : Math.max(1, Math.min(MAX, n)); render(); };
+    if (!co.canAddDevices()) { check.disabled = true; msg.textContent = 'Adding devices opens soon. Until then, email support@repeit.com and we’ll add them for you.'; return; }
+    input.addEventListener('input', function () { result.hidden = true; msg.textContent = ''; checked = null; });
+    minus.addEventListener('click', function () { setQty(qty - 1); });
+    plus.addEventListener('click', function () { setQty(qty + 1); });
+    slider.addEventListener('input', function () { setQty(slider.value); });
+    qtyBox.addEventListener('change', function () { setQty(qtyBox.value); });
+    qtyBox.addEventListener('input', function () { if (qtyBox.value !== '') setQty(qtyBox.value); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var key = input.value.trim();
+      if (!key) { show('Paste your licence key first.'); return; }
+      check.disabled = true; show('Checking…');
+      co.checkKey(key).then(function (r) {
+        check.disabled = false;
+        if (r.error === 'unknown') return show('We can’t find that key. Check it against your licence email.');
+        if (r.error === 'revoked') return show('That key no longer works, so it can’t take more devices.');
+        if (r.error) return show('We couldn’t check the key just now. Try again in a moment.');
+        if (!r.extra || !r.can_add) return show('This key can’t take extra devices. Business seats: email support@repeit.com.');
+        checked = { key: key, extra: r.extra, limit: r.device_limit || 3 };
+        msg.textContent = ''; result.hidden = false; setQty(qty);
+      });
+    });
+    buy.addEventListener('click', function () {
+      if (!checked || !co.openExtra(checked.key, checked.extra, qty)) show('Checkout couldn’t open. Try again in a moment.');
+    });
   })();
 </script>
 <script src="assets/consent.js?v=3"></script>

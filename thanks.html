@@ -80,6 +80,10 @@
         <button class="btn" id="copy" type="button">Copy key</button>
         <p>Open Repeit™, go to Settings → Licence, paste the key into the Licence key box and press Activate. It works on up to 3 devices.</p>
       </div>
+      <div id="extra" hidden>
+        <p id="extra-line"></p>
+        <p>On your new device, open Repeit™, go to Settings → Licence, paste your key into the Licence key box and press Activate.</p>
+      </div>
       <p class="muted" id="later" hidden>This is taking longer than usual. Your key is also on its way by email. If it hasn't arrived within the hour, reply to your Paddle receipt and we'll sort it out.</p>
       <p class="muted">We've also emailed the key to you. Keep the email: it's your proof of purchase if you ever need to move the key to a new device.</p>
     </section>
@@ -92,7 +96,7 @@
   </div>
 </footer>
 
-<script src="assets/checkout-config.js?v=4"></script>
+<script src="assets/checkout-config.js?v=5"></script>
 <script>
   (function () {
     var cfg = window.REPEIT_CHECKOUT || {};
@@ -108,7 +112,13 @@
       fetch(cfg.LICENCE_SERVER_URL + 'purchase?transaction_id=' + encodeURIComponent(txn))
         .then(function (r) { return r.status === 200 ? r.json() : null; })
         .then(function (body) {
-          if (body && body.licence_key) {
+          if (body && body.extra_device) {
+            // Brief 62: an extra device for a key they already have. The
+            // key isn't sent back; they typed it in.
+            document.getElementById('extra-line').textContent = 'Done. Your key now works on up to ' + body.device_limit + ' devices.';
+            waiting.hidden = true;
+            document.getElementById('extra').hidden = false;
+          } else if (body && body.licence_key) {
             document.getElementById('key').textContent = body.licence_key;
             var line = planLine(body);
             if (line) { var p = document.getElementById('plan'); p.textContent = line; p.hidden = false; }
