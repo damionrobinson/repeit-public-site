@@ -357,6 +357,7 @@
       if (DOWNLOAD_URL && mac) $('#download-link').href = DOWNLOAD_URL; else $('#download-block').style.display = 'none';
       var win = $('#thanks-windows'); if (win) win.style.display = mac ? 'none' : 'block';
       var how = $('#thanks-how'); if (how) how.style.display = mac ? 'block' : 'none';
+      var line = $('#thanks-mac-line'); if (line) line.style.display = mac ? 'inline' : 'none';
       // Founder, 24 Dec 2026: on Mac the download starts by itself; the
       // button stays as a fallback if the browser blocks it.
       if (DOWNLOAD_URL && mac) setTimeout(function () { window.location.href = DOWNLOAD_URL; }, 600);
