@@ -337,7 +337,9 @@
 
   // ---------- Beta sign-up (same Formspree form as index.html) ----------
   var FORM_ENDPOINT = 'https://formspree.io/f/mzeenoke';
-  var DOWNLOAD_URL = ''; // set once the GitHub Release exists
+  // The newest notarised Mac build: always the latest GitHub Release's
+  // Repeit-Mac.dmg (founder, 24 Dec 2026: sign up, then download).
+  var DOWNLOAD_URL = 'https://github.com/damionrobinson/repeit-releases/releases/latest/download/Repeit-Mac.dmg';
   var email = $('#email');
   if (motion) {
     var ph = function () { if (document.activeElement === email || email.value) return; email.placeholder = 'you@exmaple.com'; setTimeout(function () { email.placeholder = 'you@example.com'; }, 1400); };
@@ -349,7 +351,12 @@
     var data = new FormData(e.target); data.append('variant', 'playful');
     var done = function () {
       e.target.style.display = 'none';
-      if (DOWNLOAD_URL) $('#download-link').href = DOWNLOAD_URL; else $('#download-block').style.display = 'none';
+      // Mac: the download right away. Windows: it comes through the
+      // Microsoft Store, and we email the link when it's live there.
+      var mac = ($('#device') || {}).value !== 'windows';
+      if (DOWNLOAD_URL && mac) $('#download-link').href = DOWNLOAD_URL; else $('#download-block').style.display = 'none';
+      var win = $('#thanks-windows'); if (win) win.style.display = mac ? 'none' : 'block';
+      var how = $('#thanks-how'); if (how) how.style.display = mac ? 'block' : 'none';
       $('#thanks').style.display = 'block';
       if (window.repeitTrack) window.repeitTrack('generate_lead', { method: 'beta_form' }); // counted only if analytics accepted; no email sent to GA
     };

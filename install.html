@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opening Repeit &middot; Install help</title>
-<meta name="description" content="Repeit's beta isn't notarised by Apple yet &mdash; here's how to open it on your Mac (Apple silicon, macOS 13 or later).">
+<title>Installing Repeit &middot; Install help</title>
+<meta name="description" content="How to install Repeit on your Mac (Apple silicon, macOS 13 or later). Signed and notarised by Apple, and it updates itself.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icon-16.png">
@@ -61,26 +61,18 @@
 
 <main>
   <div class="wrap legal">
-    <h1>Opening Repeit™</h1>
-    <p class="updated">The beta isn't notarised by Apple yet, so macOS blocks it the first time you open it. That's normal for a beta, and it only takes a minute to get past. Public downloads open once Apple approves Repeit; these steps are for the beta file you were sent.</p>
-
-    <p class="note">macOS will say it "can't check Repeit for malware". That's expected until Apple notarisation is done, not a sign anything's wrong with the download.</p>
+    <h1>Installing Repeit™</h1>
+    <p class="updated">Repeit for Mac is signed and notarised by Apple, so it opens like any other app.</p>
 
     <h2>What you need</h2>
     <p>A Mac with Apple silicon (M1 or later) and macOS 13 or newer, and about 4 GB of free disk space (the models take about 2.7 GB). Intel Macs aren't supported yet. On first launch Repeit downloads its on-device models once; after that it works offline.</p>
 
     <h2>1. Open the download and drag Repeit to Applications</h2>
-    <p>Double-click the downloaded <code>.dmg</code> file (for example <code>Repeit-0.7.1-build20.dmg</code>). In the window that opens, drag <strong>Repeit</strong> onto the <strong>Applications</strong> folder next to it. The window also has a short "How to open Repeit" note with these same steps.</p>
+    <p>Double-click the downloaded <code>Repeit-Mac.dmg</code>. In the window that opens, drag <strong>Repeit</strong> onto the <strong>Applications</strong> folder next to it.</p>
 
-    <h2>2. Open it the first time</h2>
-    <p>Open Applications and double-click Repeit. macOS shows a warning and won't open it yet. Instead:</p>
-    <ol>
-      <li>Click <strong>Done</strong> (not Move to Bin).</li>
-      <li>Open <strong>System Settings &rarr; Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to Repeit.</li>
-      <li>Confirm with your password or Touch ID. You only do this once for each download.</li>
-    </ol>
-    <p>On macOS 13 or 14 there's a shortcut: right-click (or Control-click) Repeit in Applications, choose <strong>Open</strong>, then click <strong>Open</strong> again in the box that appears.</p>
-    <p>Prefer Terminal? <code>xattr -dr com.apple.quarantine /Applications/Repeit.app</code> does the same.</p>
+    <h2>2. Open it</h2>
+    <p>Open Applications and double-click Repeit. The first time, macOS asks whether you want to open an app downloaded from the internet: click <strong>Open</strong>.</p>
+    <p>Had an earlier beta of Repeit? Drag the new one over it and choose <strong>Replace</strong>. macOS may ask you to allow Accessibility again, once, because this version is signed by Apple.</p>
 
     <h2>3. Set up</h2>
     <ul>
@@ -93,7 +85,7 @@
     <p>Closing the window, or pressing &#8984;Q, puts Repeit away in the menu bar, where it keeps working. To quit it for real, click its menu bar icon and choose <strong>Quit Repeit</strong>.</p>
 
     <h2>5. Updates</h2>
-    <p>There's no auto-update for the beta yet. Check back here for a newer download and repeat steps 1 and 2 for it.</p>
+    <p>Repeit updates itself. It checks once a day, downloads a new version in the background and tells you in the menu bar, where you can click <strong>Restart to update</strong>. If you leave it, it restarts by itself when you're not using your Mac.</p>
 
     <p><a href="/">&larr; Back to repeit.com</a></p>
   </div>
