@@ -357,6 +357,9 @@
       if (DOWNLOAD_URL && mac) $('#download-link').href = DOWNLOAD_URL; else $('#download-block').style.display = 'none';
       var win = $('#thanks-windows'); if (win) win.style.display = mac ? 'none' : 'block';
       var how = $('#thanks-how'); if (how) how.style.display = mac ? 'block' : 'none';
+      // Founder, 24 Dec 2026: on Mac the download starts by itself; the
+      // button stays as a fallback if the browser blocks it.
+      if (DOWNLOAD_URL && mac) setTimeout(function () { window.location.href = DOWNLOAD_URL; }, 600);
       $('#thanks').style.display = 'block';
       if (window.repeitTrack) window.repeitTrack('generate_lead', { method: 'beta_form' }); // counted only if analytics accepted; no email sent to GA
     };
