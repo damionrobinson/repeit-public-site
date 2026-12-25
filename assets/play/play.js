@@ -351,8 +351,8 @@
     var data = new FormData(e.target); data.append('variant', 'playful');
     var done = function () {
       e.target.style.display = 'none';
-      // Mac: the download right away. Windows: it comes through the
-      // Microsoft Store, and we email the link when it's live there.
+      // Mac: the download right away. Windows: a button to Repeit's
+      // Microsoft Store page (live 25 Dec 2026).
       var mac = ($('#device') || {}).value !== 'windows';
       if (DOWNLOAD_URL && mac) $('#download-link').href = DOWNLOAD_URL; else $('#download-block').style.display = 'none';
       var win = $('#thanks-windows'); if (win) win.style.display = mac ? 'none' : 'block';
