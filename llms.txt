@@ -1,14 +1,14 @@
 # Repeit
 
-> Repeit is a cross-platform voice and writing assistant. You can talk instead of type in any app, check spelling and grammar as you type, autocorrect obvious typos, and proofread or rewrite text you select. Speech recognition, checking and rewriting run on your own device and work offline. It is made by Design Definition Limited, a small company in London.
+> Repeit is a dictation and spelling app for people with dyslexia and ADHD, on Mac and Windows 11. You can talk instead of type in any app, check spelling and grammar as you type, autocorrect obvious typos, and proofread or rewrite text you select. Speech recognition, checking and rewriting run on your own device and work offline. It is made by Design Definition Limited, a small company in London.
 
 The name is spelled R-e-p-e-i-t on purpose: fixing typos is the job. People also search for "Repeat".
 
-Repeit is built to run on every major platform: Mac, Windows, Linux, iPhone and Android, with one licence across your devices. The first release is a free beta for Mac (Apple silicon, macOS 13 or later), and the other platforms follow.
+Repeit is out now for Mac (Apple silicon, macOS 13 or later) and Windows 11 (from the Microsoft Store). iPhone and Android are coming. Everything is free for 30 days; dictation and spelling underlines stay free after that.
 
 ## Who it's for
 
-- People with dyslexia, and anyone who finds it easier to talk than type
+- People with dyslexia or ADHD, and anyone who finds it easier to talk than type
 - People writing in English as a second language
 - People whose work depends on details, such as finance, law, health and engineering
 - People who don't want their writing or voice sent to someone else's servers
@@ -36,11 +36,11 @@ Repeit is built to run on every major platform: Mac, Windows, Linux, iPhone and 
 
 ## Pages
 
-- [Home](https://repeit.com/): what Repeit does, and the free beta
+- [Home](https://repeit.com/): what Repeit does, and how to get it
 - [Features](https://repeit.com/features.html): every feature, marked free or with a licence
 - [Prices](https://repeit.com/buy.html): current prices and what each licence includes
 - [About](https://repeit.com/about.html): why it was built, its limits, and the models it runs
-- [Install help](https://repeit.com/install.html): what you need and how to open the beta on Mac
+- [Install help](https://repeit.com/install.html): what you need and how to install it on Mac
 - [Changelog](https://repeit.com/changelog.html): every change, newest first
 
 ## Optional
