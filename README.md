@@ -1,20 +1,60 @@
-# repeit.com
+# Repeit
 
-A one-page static site: `index.html` plus `assets/` copied from the brand site kit (`docs/designs/brand/assets/site-kit/repeit/`). There's no build step and no script dependencies; the only external request is the Atkinson Hyperlegible font from Google Fonts.
+**Dictation and spelling help for people with dyslexia and ADHD.** Say it, or spell it how it sounds. Repeit works in the apps you already use, on your own device.
 
-- **Headline test:** version A (students) is the default. Version B (developers) is at `?v=b`. Everything below the hero is identical. The sign-up form sends the version with each entry.
-- **Sign-up form:** posts to Formspree (`FORM_ENDPOINT` in `index.html`, form "repeit.com beta sign-up" in the founder's Formspree account). Formspree emails each sign-up to the founder; it sends the person nothing. On Mac the download starts on the page straight after sign-up (`DOWNLOAD_URL` in `assets/play/play.js`: the latest `Repeit-Mac.dmg` in the public `repeit-releases` repo). Windows sign-ups get the Store link by email, by hand for now.
-- **Checkout:** `buy.html` opens a Paddle overlay checkout for the one-time licence price. On `checkout.completed` it sends the buyer to `thanks.html?transaction_id=…`, which polls the licence server's `GET /purchase` for the key that the webhook mints (the emailed key is the main copy). All settings live in `assets/checkout-config.js`: environment, client token, price ID and licence-server URL. Swap all four together when going live. While any is empty, the page says "Not on sale yet". `buy.html` isn't linked from the home page yet, because the home page is still the beta sign-up page. Paddle.js (cdn.paddle.com) loads only on `buy.html`.
-- **Brand rules:** "Repeit" only in the brand. Coral is used only for the squiggle. Light and dark follow the system setting.
+**[Get Repeit at repeit.com](https://repeit.com)** for Mac or Windows 11. Everything is free for 30 days, with no card and no account.
 
-## Hosting (free)
+Yes, the name is spelled wrong on purpose. Fixing typos is the job.
 
-**GitHub Pages (recommended for now).**
-1. Create a new **public** repo, e.g. `repeit-site`. Pages on a private repo needs a paid plan, and `repeit.app` should stay private.
-2. Copy this folder's contents to the repo root and push.
-3. Go to Settings › Pages › Deploy from branch › `main` / root.
-4. For the domain: add a `CNAME` file containing `repeit.com`, then at the registrar point `A` records to `185.199.108.153`, `.109.153`, `.110.153` and `.111.153`, and `www` as a CNAME to `<user>.github.io`. Tick "Enforce HTTPS" once the certificate is issued.
+## What it does
 
-**Alternative: Cloudflare Pages** (also free). Upload the folder or connect the repo. It gives you redirects (faithfully.io → repeit.com) and privacy-friendly Web Analytics in the same place, which suits the headline test.
+**Free, for good**
 
-Publishing and buying the domain are the founder's call (AGENTS.md: zero spend, no publishing without authorisation).
+- **Dictation in any app.** Hold a key, say what you mean, let go. Your words land where your cursor is, without the ums.
+- **Spelling and grammar underlines as you type**, in most text boxes.
+- **Spelling by sound.** Spell a word the way it sounds, and Repeit suggests the one you meant. It never swaps it on its own.
+- **Your text, your way.** Text size, fonts and colours for Repeit's own screens and cards.
+
+**With the 30-day trial or a licence**
+
+- **Read aloud.** Select text and hear it read back.
+- **Calm mode.** No pop-ups while you write. It waits until you pause.
+- **Fix typos automatically**, or fix every small slip in a sentence at once.
+- **Proofread or rewrite** the text you select.
+- **The meaning guard.** If an edit would drop a "not", change a number or remove a name, Repeit stops and tells you why.
+- **Learns your fixes**, so the one you pick comes first next time.
+- **Keyboard and screen reader support** for the cards.
+
+[See every feature](https://repeit.com/features.html)
+
+## Your words stay yours
+
+- Speech, checking and rewriting run on your own device, and keep working offline once set up.
+- You can connect Claude, ChatGPT or your own server for rewrites. Your text goes there only when you ask.
+- Repeit sends counts of how it's used, never your text. You can turn that off in Settings.
+
+[Read the privacy notice](https://repeit.com/privacy.html)
+
+## What you need
+
+- **Mac:** Apple silicon (M1 or later) and macOS 13 or later. Intel Macs aren't supported yet.
+- **Windows:** Windows 11, from the [Microsoft Store](https://apps.microsoft.com/detail/9pf0fthl5vh0).
+- **Space:** about 5 GB free. Repeit downloads about 3.1 GB of speech and writing models once, when you first open it.
+
+iPhone and Android are coming.
+
+## What it can't do yet
+
+- Spelling and grammar checking is in English only.
+- It doesn't check code editors, terminals or password fields.
+- It doesn't catch every grammar mistake, and dictation can be less accurate with strong accents.
+
+[More about Repeit](https://repeit.com/about.html) · [Install help](https://repeit.com/install.html) · [What's new](https://repeit.com/changelog.html)
+
+## About this repository
+
+These are the files behind [repeit.com](https://repeit.com). The app's own code isn't here.
+
+Questions, or something not working? Email [support@repeit.com](mailto:support@repeit.com).
+
+Repeit is made by Design Definition Limited, a small company in London.
