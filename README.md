@@ -1,4 +1,4 @@
-# Repeit
+# Repeit Public Website
 
 **Dictation and spelling help for people with dyslexia and ADHD.** Say it, or spell it how it sounds. Repeit works in the apps you already use, on your own device.
 
