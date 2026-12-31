@@ -44,131 +44,96 @@
   .todo { background: var(--warn-soft); color: var(--warn-ink); border-radius: 6px; padding: 1px 7px; font-weight: 700; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
-  footer nav a { margin-right: 16px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .summary { background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 18px 20px 4px; margin: 0 0 28px; box-shadow: 4px 4px 0 var(--ink); }
   h3 { font-size: 17px; margin: 20px 0 6px; }
   ul, ol { margin: 0 0 16px; padding-left: 22px; } li { margin: 0 0 8px; }
   table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 15px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-weight: 700; } code { font-size: 14px; }
+  th { font-weight: 700; } code { font-size: 14px; overflow-wrap: anywhere; }
+  @media (max-width: 480px) { th, td { padding: 8px 5px; } }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a href="/" aria-label="Repeit home">
-      <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit">
-      <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit">
-    </a>
-  </div>
+<header><div class="wrap"><a href="/" aria-label="Repeit home"> <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit"> <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit"> </a></div>
 </header>
-
-<main>
-  <div class="wrap legal">
-    <h1>Privacy notice</h1>
-    <!-- Set to the day this version is published (brief 08). -->
-    <p class="updated">Last updated: 24 December 2026</p>
-
-    <div class="summary">
-      <p><strong>The short version.</strong> Repeit™ works on your device. What you write and what you say never leave it unless you choose to send text to an AI provider you connect yourself, and ask it to. We don’t have accounts, we don’t sell data, and we don’t show ads.</p>
-      <p>On this website we use Google Analytics <strong>only if you accept it</strong>. When you buy, Paddle handles your payment. Below is everything, in plain English.</p>
-    </div>
-
-    <h2 id="who">1. Who we are</h2>
-    <p><strong>Design Definition Limited</strong>, a private limited company registered in England and Wales (company number 15183622), with its registered office at 27 Old Gloucester Street, London, WC1N 3AX, makes Repeit and runs repeit.com. We are the “controller” of the personal data described here, except where we say someone else is. Contact: <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
-
-    <h2 id="app"><span id="in-the-app"></span>2. In the app</h2>
-    <h3>What stays on your device (we never receive it)</h3>
-    <ul>
-      <li>Everything you dictate, type, select, proofread or rewrite, and the audio of your voice.</li>
-      <li>Your history, notes, dictionary, snippets and style rules.</li>
-      <li>API keys for any AI provider you connect. They are stored in your device’s secure keychain, and nowhere else.</li>
-      <li>Your licence, kept as a signed file in Repeit’s data folder on your device.</li>
-    </ul>
-    <p>Speech recognition, checking and rewriting run on your device and work offline once set up. The always-on checker never sends text anywhere. Repeit never reads password or other secure fields, and skips code editors and terminals.</p>
-
-    <h3>What leaves your device, and why</h3>
-    <ul>
-      <li><strong>Model downloads.</strong> On first use, Repeit downloads its speech and writing model files from Hugging Face. Like any download, Hugging Face sees your IP address. No personal content is sent.</li>
-      <li><strong>Update check (Mac).</strong> Once a day, Repeit for Mac asks GitHub whether there's a newer version, and downloads it from GitHub if there is. Like any download, GitHub sees your IP address. Nothing about you or your text is sent.</li>
-      <li><strong>Your device’s ID.</strong> The 30-day trial starts by itself the first time Repeit can reach the internet. To start it, Repeit sends your device’s ID (the identifier your operating system gives the device, not its serial number) to our licence server at licence.repeit.com. That’s how a reinstall on the same device doesn’t start a new trial. No name, email or content is sent.</li>
-      <li><strong>Your licence key.</strong> Activating a licence sends your key and a one-way code made from your device’s ID, so we can keep to the devices your key covers (3, or up to 5 if you add a device). When you add a device on our Buy page, the page sends your key to our server to check it, and your key goes to Paddle with that purchase so we know which key to add the device to. After activation, Repeit works offline. Once a day, when you’re online, the app checks your licence key with our server. It sends only the key and a one-way device code, never your text.</li>
-      <li><strong>Usage counts (on unless you turn them off).</strong> Repeit sends counts and labels of how you use it, like words dictated, fixes made, how often auto-fix fixed a typo or was undone, and whether auto-fix is switched on or off. We never send your text; it all stays on your device. The counts are linked to your device’s ID, and to your licence key once you’ve bought one, so we can see how Repeit is used, whether people keep using it, and fix problems. You can turn this off any time in Settings → Privacy, and sending stops. We keep these counts until you ask us to delete them: email support@repeit.com and we’ll delete everything linked to your device and licence key.</li>
-      <li><strong>Also share words (off unless you turn it on).</strong> Needs usage counts on. Sends single words Repeit underlined, or that you corrected yourself and it missed, never a sentence. Switch it on or off in Settings → Privacy.</li>
-      <li><strong>Crash reports.</strong> If Repeit crashes, it sends where in the code the crash happened, never what you were writing, with your licence key (or your device’s ID if you don’t have a licence) so we can fix problems affecting you.</li>
-      <li><strong>Feedback you choose to send.</strong> When you use “Report a problem” or send feedback, we receive your message, any screenshot you attach, and app details (app version, operating system) unless you untick them.</li>
-      <li><strong>AI providers you connect (optional).</strong> If you connect Claude (Anthropic), ChatGPT (OpenAI) or your own server, Repeit sends the text you ask it to rewrite or check straight to that provider, only when you ask (for example when you press the fix shortcut or open the card). We don’t see it. That provider’s privacy policy applies.</li>
-    </ul>
-
-    <h2 id="website">3. This website</h2>
-    <h3 id="cookies">Analytics and cookies</h3>
-    <p>When you first visit, we ask whether you accept analytics. <strong>If you say no, or don’t answer, we don’t load Google Analytics and no analytics cookies are set.</strong> If you accept, we use Google Analytics 4 to learn how many people visit, which pages they look at, roughly where they are (country and city, worked out from the IP address, which Google Analytics 4 doesn’t store), what device and browser they use, how they found us, and whether they sign up for the beta or buy. We have switched off Google signals, ad personalisation and sharing our data with Google for its own purposes. Google acts as our processor. We keep this data for 2 months.</p>
-    <p>Cookies set only if you accept:</p>
-    <table>
-      <tr><th>Cookie</th><th>Set by</th><th>Purpose</th><th>Lasts</th></tr>
-      <tr><td><code>_ga</code></td><td>Google Analytics</td><td>Tells visits apart, without identifying you</td><td>2 years</td></tr>
-      <tr><td><code>_ga_F3P1BZFKBR</code></td><td>Google Analytics</td><td>Keeps track of the current visit</td><td>2 years</td></tr>
-    </table>
-    <p>We also save your cookie choice, and your light or dark setting, in your browser’s local storage. These are needed for the site to remember what you chose, and aren’t sent to us. You can change your mind at any time with <a href="#" data-cookie-settings>Cookie settings</a>. Saying no deletes the analytics cookies.</p>
-
-    <h3>Beta sign-up</h3>
-    <p>If you join the beta, we collect your email address and any optional answers you give (what you mostly write, and whether you’re interested in the accessibility price or translation help). We use them to send you the beta and news about Repeit, and to understand who it’s for. Our form provider, Formspree, processes the sign-up for us. We keep your details until you unsubscribe or ask us to delete them, and in any case no more than 12 months after the beta ends. Every email has an unsubscribe link.</p>
-
-    <h3>Buying a licence</h3>
-    <p>Paddle.com is the merchant of record. It collects your name, email, payment and billing details, and is responsible for that data under <a href="https://www.paddle.com/legal/privacy" rel="noopener">Paddle’s privacy policy</a>. Paddle tells us about the sale: a transaction ID, the product, the country, and your email address. We use your email address once, to send your licence key through our email provider, Resend. We don’t store it in our licence system. We keep the licence key, transaction ID, the plan you bought and the one-way device codes that activated it while the licence is valid, plus 6 years for tax and accounting records.</p>
-
-    <h3>Emails to us</h3>
-    <p>If you email <a href="mailto:support@repeit.com">support@repeit.com</a>, we keep the conversation for as long as we need it to help you, and then no more than 2 years.</p>
-
-    <h3 id="outreach">When we write to organisations</h3>
-    <p>Sometimes we email people at charities, companies and other organisations, to ask for feedback or tell them about Repeit. We only use work contact details that the organisation or the person publishes themselves, for example on their own website, and we write to one person at a time. We never buy or rent contact lists. We keep the person’s name, organisation and email address, and a note of when we wrote and what they said, so we don’t write twice or to someone who has said no. Every email says how to opt out. If you tell us to stop, or say no, we won’t write again, and we keep only a note of your email address so it stays that way. Otherwise we delete these details no more than 2 years after we last wrote. Our email runs on Google’s Gmail.</p>
-
-    <h3>Hosting and fonts</h3>
-    <p>The website is hosted on GitHub Pages, and our licence server runs on DigitalOcean. Like all web servers, they briefly log IP addresses for security. The website loads its fonts from Google Fonts, which means your browser asks Google for the font files and Google sees your IP address.</p>
-
-    <h2 id="legal-basis">4. Our legal reasons</h2>
-    <ul>
-      <li><strong>Consent</strong>: Google Analytics and beta emails. You can withdraw consent at any time.</li>
-      <li><strong>Contract</strong>: licences, trials, device activation and sending your licence key.</li>
-      <li><strong>Legitimate interests</strong>: usage counts and crash reports (to understand how Repeit is used and fix problems; you can turn usage counts off at any time), keeping our servers secure, preventing trial and licence abuse and copying, answering feedback and support emails, writing to organisations about Repeit, and enforcing our terms.</li>
-      <li><strong>Legal obligation</strong>: tax and accounting records.</li>
-    </ul>
-
-    <h2 id="sharing">5. Who else is involved</h2>
-    <p>We never sell personal data. We use these service providers, only for the purposes above:</p>
-    <table>
-      <tr><th>Provider</th><th>What for</th><th>Where</th></tr>
-      <tr><td>Paddle</td><td>Payments, tax, invoices (separate controller)</td><td>UK, EU and US</td></tr>
-      <tr><td>Google (Analytics, Fonts, Gmail)</td><td>Website analytics (if you accept), fonts, our email</td><td>EU and US</td></tr>
-      <tr><td>Formspree</td><td>Beta sign-up form</td><td>US</td></tr>
-      <tr><td>Resend</td><td>Sending licence-key emails</td><td>US</td></tr>
-      <tr><td>DigitalOcean</td><td>Hosting our licence server</td><td>Depends on server region</td></tr>
-      <tr><td>GitHub</td><td>Hosting this website</td><td>US</td></tr>
-      <tr><td>Hugging Face</td><td>Serving model downloads to the app</td><td>US and EU</td></tr>
-      <tr><td>GitHub</td><td>Serving app updates and the Mac download</td><td>US</td></tr>
-    </table>
-    <p>Where data goes outside the UK, we rely on UK adequacy regulations (including the UK Extension to the EU–US Data Privacy Framework) or the UK International Data Transfer Addendum to the EU Standard Contractual Clauses. We may also share information if the law requires it, or to protect our rights, for example against unlawful copying of Repeit.</p>
-
-    <h2 id="rights">6. Your rights</h2>
-    <p>You can ask to see, correct, delete or export your personal data, to restrict or object to how we use it, and to withdraw consent. Email <a href="mailto:support@repeit.com">support@repeit.com</a>; we reply within one month. Because Repeit keeps your content on your device, you control it directly: deleting Repeit or its data folder deletes it. If you’re unhappy, you can complain to the UK Information Commissioner’s Office (<a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>), or to your local data protection authority if you live in the EU.</p>
-
-    <h2 id="children">7. Children</h2>
-    <p>Repeit and this website aren’t aimed at children under 13, and the beta sign-up is for people aged 16 and over. If you think a child has given us personal data, contact us and we’ll delete it.</p>
-
-    <h2 id="security">8. Security</h2>
-    <p>We keep what we hold to a minimum, use encrypted connections, sign licence data so it can’t be forged, and store optional AI provider API keys in the operating system’s secure key store, and your licence in a signed file on your device.</p>
-
-    <h2 id="changes">9. Changes</h2>
-    <p>If we change this notice, we’ll update the date at the top. If a change matters, for example a new kind of data, we’ll say so on this site and, for licence holders, by email, before it applies.</p>
-  </div>
+<main><div class="wrap legal"><h1>Privacy notice</h1>
+<p class="updated">Last updated: 31 December 2026</p>
+<div class="summary"><p><strong>The short version.</strong> Repeit™ works on your device. What you write and what you say never leave it unless you choose to send text to an AI provider you connect yourself, and ask it to. We don’t have accounts, we don’t sell data, and we don’t show ads.</p>
+<p>On this website we use Google Analytics <strong>only if you accept it</strong>. When you buy, Paddle handles your payment. Below is everything, in plain English.</p>
+</div>
+<h2 id="who">1. Who we are</h2>
+<p><strong>Design Definition Limited</strong>, a private limited company registered in England and Wales (company number 15183622), with its registered office at 27 Old Gloucester Street, London, WC1N 3AX, makes Repeit and runs repeit.com. We are the “controller” of the personal data described here, except where we say someone else is. Contact: <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
+<h2 id="app"><span id="in-the-app"></span>2. In the app</h2>
+<h3>What stays on your device (we never receive it)</h3>
+<ul><li>Everything you dictate, type, select, proofread or rewrite, and the audio of your voice.</li>
+<li>Your history, notes, dictionary, snippets and style rules.</li>
+<li>API keys for any AI provider you connect. They are stored in your device’s secure keychain, and nowhere else.</li>
+<li>Your licence, kept as a signed file in Repeit’s data folder on your device.</li>
+</ul>
+<p>Speech recognition, checking and rewriting run on your device and work offline once set up. The always-on checker never sends text anywhere. Repeit never reads password or other secure fields, and skips code editors and terminals.</p>
+<h3>What leaves your device, and why</h3>
+<ul><li><strong>Model downloads.</strong> On first use, Repeit downloads its speech and writing model files from Hugging Face. Like any download, Hugging Face sees your IP address. No personal content is sent.</li>
+<li><strong>Update check (Mac).</strong> Once a day, Repeit for Mac asks GitHub whether there's a newer version, and downloads it from GitHub if there is. Like any download, GitHub sees your IP address. Nothing about you or your text is sent.</li>
+<li><strong>Your device’s ID.</strong> The 30-day trial starts by itself the first time Repeit can reach the internet. To start it, Repeit sends your device’s ID (the identifier your operating system gives the device, not its serial number) to our licence server at licence.repeit.com. That’s how a reinstall on the same device doesn’t start a new trial. No name, email or content is sent.</li>
+<li><strong>Your licence key.</strong> Activating a licence sends your key and a one-way code made from your device’s ID, so we can keep to the devices your key covers (3, plus any extra devices you buy). When you add a device on our Buy page, the page sends your key to our server to check it, and your key goes to Paddle with that purchase so we know which key to add the device to. After activation, Repeit works offline. Once a day, when you’re online, the app checks your licence key with our server. It sends only the key and a one-way device code, never your text.</li>
+<li><strong>Usage counts (on unless you turn them off).</strong> Repeit sends counts and labels of how you use it, like words dictated, fixes made, how often auto-fix fixed a typo or was undone, and whether auto-fix is switched on or off. We never send your text; it all stays on your device. The counts are linked to your device’s ID, and to your licence key once you’ve bought one, so we can see how Repeit is used, whether people keep using it, and fix problems. You can turn this off any time in Settings → Privacy, and sending stops. We keep these counts until you ask us to delete them: email support@repeit.com and we’ll delete everything linked to your device and licence key.</li>
+<li><strong>Also share words (off unless you turn it on).</strong> Needs usage counts on. Sends single words Repeit underlined, or that you corrected yourself and it missed, never a sentence. Switch it on or off in Settings → Privacy.</li>
+<li><strong>Crash reports.</strong> If Repeit crashes, it sends where in the code the crash happened, never what you were writing, with your licence key (or your device’s ID if you don’t have a licence) so we can fix problems affecting you.</li>
+<li><strong>Feedback you choose to send.</strong> When you use “Report a problem” or send feedback, we receive your message, any screenshot you attach, and app details (app version, operating system) unless you untick them.</li>
+<li><strong>AI providers you connect (optional).</strong> If you connect Claude (Anthropic), ChatGPT (OpenAI) or your own server, Repeit sends the text you ask it to rewrite or check straight to that provider, only when you ask (for example when you press the fix shortcut or open the card). We don’t see it. That provider’s privacy policy applies.</li>
+</ul>
+<h2 id="website">3. This website</h2>
+<h3 id="cookies">Analytics and cookies</h3>
+<p>When you first visit, we ask whether you accept analytics. <strong>If you say no, or don’t answer, we don’t load Google Analytics and no analytics cookies are set.</strong> If you accept, we use Google Analytics 4 to learn how many people visit, which pages they look at, roughly where they are (country and city, worked out from the IP address, which Google Analytics 4 doesn’t store), what device and browser they use, how they found us, and whether they sign up for the beta or buy. We have switched off Google signals, ad personalisation and sharing our data with Google for its own purposes. Google acts as our processor. We keep this data for 2 months.</p>
+<p>Cookies set only if you accept:</p>
+<table><tr><th>Cookie</th><th>Set by</th><th>Purpose</th><th>Lasts</th></tr>
+<tr><td><code>_ga</code></td><td>Google Analytics</td><td>Tells visits apart, without identifying you</td><td>2 years</td></tr>
+<tr><td><code>_ga_F3P1BZFKBR</code></td><td>Google Analytics</td><td>Keeps track of the current visit</td><td>2 years</td></tr>
+</table>
+<p>We also save your cookie choice, and your light or dark setting, in your browser’s local storage. These are needed for the site to remember what you chose, and aren’t sent to us. You can change your mind at any time with <a href="#" data-cookie-settings>Cookie settings</a>. Saying no deletes the analytics cookies.</p>
+<h3>Beta sign-up</h3>
+<p>If you join the beta, we collect your email address and any optional answers you give (what you mostly write, and whether you’re interested in the accessibility price or translation help). We use them to send you the beta and news about Repeit, and to understand who it’s for. Our form provider, Formspree, processes the sign-up for us. We keep your details until you unsubscribe or ask us to delete them, and in any case no more than 12 months after the beta ends. Every email has an unsubscribe link.</p>
+<h3>Buying a licence</h3>
+<p>Paddle.com is the merchant of record. It collects your name, email, payment and billing details, and is responsible for that data under <a href="https://www.paddle.com/legal/privacy" rel="noopener">Paddle’s privacy policy</a>. Paddle tells us about the sale: a transaction ID, the product, the country, and your email address. We use your email address once, to send your licence key through our email provider, Resend. We don’t store it in our licence system. We keep the licence key, transaction ID, the plan you bought and the one-way device codes that activated it while the licence is valid, plus 6 years for tax and accounting records.</p>
+<h3>Emails to us</h3>
+<p>If you email <a href="mailto:support@repeit.com">support@repeit.com</a>, we keep the conversation for as long as we need it to help you, and then no more than 2 years.</p>
+<h3 id="outreach">When we write to organisations</h3>
+<p>Sometimes we email people at charities, companies and other organisations, to ask for feedback or tell them about Repeit. We only use work contact details that the organisation or the person publishes themselves, for example on their own website, and we write to one person at a time. We never buy or rent contact lists. We keep the person’s name, organisation and email address, and a note of when we wrote and what they said, so we don’t write twice or to someone who has said no. Every email says how to opt out. If you tell us to stop, or say no, we won’t write again, and we keep only a note of your email address so it stays that way. Otherwise we delete these details no more than 2 years after we last wrote. Our email runs on Google’s Gmail.</p>
+<h3>Hosting and fonts</h3>
+<p>The website is hosted on GitHub Pages, and our licence server runs on DigitalOcean. Like all web servers, they briefly log IP addresses for security. The website loads its fonts from Google Fonts, which means your browser asks Google for the font files and Google sees your IP address.</p>
+<h2 id="legal-basis">4. Our legal reasons</h2>
+<ul><li><strong>Consent</strong>: Google Analytics and beta emails. You can withdraw consent at any time.</li>
+<li><strong>Contract</strong>: licences, trials, device activation and sending your licence key.</li>
+<li><strong>Legitimate interests</strong>: usage counts and crash reports (to understand how Repeit is used and fix problems; you can turn usage counts off at any time), keeping our servers secure, preventing trial and licence abuse and copying, answering feedback and support emails, writing to organisations about Repeit, and enforcing our terms.</li>
+<li><strong>Legal obligation</strong>: tax and accounting records.</li>
+</ul>
+<h2 id="sharing">5. Who else is involved</h2>
+<p>We never sell personal data. We use these service providers, only for the purposes above:</p>
+<table><tr><th>Provider</th><th>What for</th><th>Where</th></tr>
+<tr><td>Paddle</td><td>Payments, tax, invoices (separate controller)</td><td>UK, EU and US</td></tr>
+<tr><td>Google (Analytics, Fonts, Gmail)</td><td>Website analytics (if you accept), fonts, our email</td><td>EU and US</td></tr>
+<tr><td>Formspree</td><td>Beta sign-up form</td><td>US</td></tr>
+<tr><td>Resend</td><td>Sending licence-key emails</td><td>US</td></tr>
+<tr><td>DigitalOcean</td><td>Hosting our licence server</td><td>Depends on server region</td></tr>
+<tr><td>GitHub</td><td>Hosting this website</td><td>US</td></tr>
+<tr><td>Hugging Face</td><td>Serving model downloads to the app</td><td>US and EU</td></tr>
+<tr><td>GitHub</td><td>Serving app updates and the Mac download</td><td>US</td></tr>
+</table>
+<p>Where data goes outside the UK, we rely on UK adequacy regulations (including the UK Extension to the EU–US Data Privacy Framework) or the UK International Data Transfer Addendum to the EU Standard Contractual Clauses. We may also share information if the law requires it, or to protect our rights, for example against unlawful copying of Repeit.</p>
+<h2 id="rights">6. Your rights</h2>
+<p>You can ask to see, correct, delete or export your personal data, to restrict or object to how we use it, and to withdraw consent. Email <a href="mailto:support@repeit.com">support@repeit.com</a>; we reply within one month. Because Repeit keeps your content on your device, you control it directly: deleting Repeit or its data folder deletes it. If you’re unhappy, you can complain to the UK Information Commissioner’s Office (<a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>), or to your local data protection authority if you live in the EU.</p>
+<h2 id="children">7. Children</h2>
+<p>Repeit and this website aren’t aimed at children under 13, and the beta sign-up is for people aged 16 and over. If you think a child has given us personal data, contact us and we’ll delete it.</p>
+<h2 id="security">8. Security</h2>
+<p>We keep what we hold to a minimum, use encrypted connections, sign licence data so it can’t be forged, and store optional AI provider API keys in the operating system’s secure key store, and your licence in a signed file on your device.</p>
+<h2 id="changes">9. Changes</h2>
+<p>If we change this notice, we’ll update the date at the top. If a change matters, for example a new kind of data, we’ll say so on this site and, for licence holders, by email, before it applies.</p>
+</div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span>
-    <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
-  </div>
+<footer><div class="wrap"><span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span><nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav></div>
 </footer>
+
 <script src="assets/consent.js?v=3"></script>
 </body>
 </html>

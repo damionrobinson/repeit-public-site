@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your licence key &middot; Repeit</title>
+<title>Your licence key · Repeit</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
@@ -55,45 +55,28 @@
   .muted { color: var(--muted); }
   [hidden] { display: none !important; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
-  footer nav a { margin-right: 16px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a href="/" aria-label="Repeit home">
-      <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit">
-      <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit">
-    </a>
-  </div>
+<header><div class="wrap"><a href="/" aria-label="Repeit home"> <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit"> <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit"> </a></div>
 </header>
-
-<main>
-  <div class="wrap">
-    <h1>Thanks. You're all set.</h1>
-    <section class="card" aria-live="polite">
-      <p id="waiting">Getting your licence key ready…</p>
-      <div id="ready" hidden>
-        <p>Your licence key:</p>
-        <div class="key" id="key"></div>
-        <p id="plan" hidden></p>
-        <button class="btn" id="copy" type="button">Copy key</button>
-        <p>Open Repeit™, go to Settings → Licence, paste the key into the Licence key box and press Activate. It works on up to 3 devices.</p>
-      </div>
-      <div id="extra" hidden>
-        <p id="extra-line"></p>
-        <p>On your new device, open Repeit™, go to Settings → Licence, paste your key into the Licence key box and press Activate.</p>
-      </div>
-      <p class="muted" id="later" hidden>This is taking longer than usual. Your key is also on its way by email. If it hasn't arrived within the hour, reply to your Paddle receipt and we'll sort it out.</p>
-      <p class="muted">We've also emailed the key to you. Keep the email: it's your proof of purchase if you ever need to move the key to a new device.</p>
-    </section>
-  </div>
+<main><div class="wrap"><h1>Thanks. You're all set.</h1>
+<section class="card" aria-live="polite"><p id="waiting">Getting your licence key ready…</p>
+<div id="ready" hidden><p>Your licence key:</p>
+<div class="key" id="key"></div>
+<p id="plan" hidden></p>
+<button class="btn" id="copy" type="button">Copy key</button><p>Open Repeit™, go to Settings → Licence, paste the key into the Licence key box and press Activate. It works on up to 3 devices.</p>
+</div>
+<div id="extra" hidden><p id="extra-line"></p>
+<p>On your new device, open Repeit™, go to Settings → Licence, paste your key into the Licence key box and press Activate.</p>
+</div>
+<p class="muted" id="later" hidden>This is taking longer than usual. Your key is also on its way by email. If it hasn't arrived within the hour, reply to your Paddle receipt and we'll sort it out.</p>
+<p class="muted">We've also emailed the key to you. Keep the email: it's your proof of purchase if you ever need to move the key to a new device.</p>
+</section>
+</div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
-  </div>
+<footer><div class="wrap"><nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav></div>
 </footer>
 
 <script src="assets/checkout-config.js?v=5"></script>

@@ -44,56 +44,37 @@
   .todo { background: var(--warn-soft); color: var(--warn-ink); border-radius: 6px; padding: 1px 7px; font-weight: 700; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
-  footer nav a { margin-right: 16px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .summary { background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 18px 20px 4px; margin: 0 0 28px; box-shadow: 4px 4px 0 var(--ink); }
   h3 { font-size: 17px; margin: 20px 0 6px; }
   ul, ol { margin: 0 0 16px; padding-left: 22px; } li { margin: 0 0 8px; }
   table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 15px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-weight: 700; } code { font-size: 14px; }
+  th { font-weight: 700; } code { font-size: 14px; overflow-wrap: anywhere; }
+  @media (max-width: 480px) { th, td { padding: 8px 5px; } }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a href="/" aria-label="Repeit home">
-      <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit">
-      <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit">
-    </a>
-  </div>
+<header><div class="wrap"><a href="/" aria-label="Repeit home"> <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit"> <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit"> </a></div>
 </header>
-
-<main>
-  <div class="wrap legal">
-    <h1>Refunds</h1>
-    <!-- Set to the day this version is published. Same policy as Terms §8 (terms.html#refunds); change both together. -->
-    <p class="updated">Last updated: 25 November 2026</p>
-
-    <div class="summary">
-      <p><strong>The short version.</strong> If Repeit™ isn’t right for you, you can have a full refund within 14 days of buying, for any reason.</p>
-    </div>
-
-    <h2 id="policy">14-day refund</h2>
-    <p>You can ask for a full refund within 14 days of buying a Yearly or Pay once licence, for any reason. You don’t have to explain why.</p>
-
-    <h2 id="how">How to ask</h2>
-    <ul>
-      <li>Email <a href="mailto:support@repeit.com">support@repeit.com</a>, or</li>
-      <li>use the link in your Paddle receipt.</li>
-    </ul>
-    <p>Licences are sold by our reseller, Paddle.com, the merchant of record, so the refund comes from Paddle to the way you paid.</p>
-
-    <h2 id="rights">Your other rights</h2>
-    <p>This doesn’t affect your other legal rights as a consumer. The full <a href="terms.html#buying">terms</a> say more about buying a licence.</p>
-  </div>
+<main><div class="wrap legal"><h1>Refunds</h1>
+<p class="updated">Last updated: 25 November 2026</p>
+<div class="summary"><p><strong>The short version.</strong> If Repeit™ isn’t right for you, you can have a full refund within 14 days of buying, for any reason.</p>
+</div>
+<h2 id="policy">14-day refund</h2>
+<p>You can ask for a full refund within 14 days of buying a Yearly or Pay once licence, for any reason. You don’t have to explain why.</p>
+<h2 id="how">How to ask</h2>
+<ul><li>Email <a href="mailto:support@repeit.com">support@repeit.com</a>, or</li>
+<li>use the link in your Paddle receipt.</li>
+</ul>
+<p>Licences are sold by our reseller, Paddle.com, the merchant of record, so the refund comes from Paddle to the way you paid.</p>
+<h2 id="rights">Your other rights</h2>
+<p>This doesn’t affect your other legal rights as a consumer. The full <a href="terms.html#buying">terms</a> say more about buying a licence.</p>
+</div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span>
-    <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
-  </div>
+<footer><div class="wrap"><span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span><nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav></div>
 </footer>
+
 <script src="assets/consent.js?v=3"></script>
 </body>
 </html>

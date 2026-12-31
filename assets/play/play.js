@@ -365,7 +365,7 @@
       if (window.repeitTrack) window.repeitTrack('generate_lead', { method: 'beta_form' }); // counted only if analytics accepted; no email sent to GA
     };
     var button = e.target.querySelector('button');
-    var failed = function () { button.disabled = false; button.textContent = 'Get the beta'; toast('Sorry, that didn’t go through. Please try again in a moment.'); };
+    var failed = function () { button.disabled = false; button.textContent = 'Get started — it’s free'; toast('Sorry, that didn’t go through. Please try again in a moment.'); };
     button.disabled = true; button.textContent = 'Sending…';
     fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } }).then(function (r) { if (r.ok) done(); else failed(); }, failed);
   });

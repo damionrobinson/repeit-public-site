@@ -21,121 +21,110 @@
 <link rel="stylesheet" href="assets/play/about.css?v=2">
 </head>
 <body>
-
-<header class="nav">
-  <a class="logo" href="/" aria-label="Repeit home">
-    <img class="on-light" src="assets/wordmark-ink.svg" alt="Repeit">
-    <img class="on-dark" src="assets/wordmark-paper.svg" alt="Repeit">
-  </a>
-  <nav class="links mono" id="site-menu" aria-label="Pages">
-    <a href="features.html">Features</a>
-    <a href="business.html">Business</a>
-    <a href="buy.html">Pricing</a>
-    <a href="about.html">About</a>
-    <a class="menu-only" href="/#beta">Get started — it’s free</a>
-  </nav>
-  <span class="spacer"></span>
-  <button class="theme" id="theme" type="button" aria-label="Switch light or dark">☾</button>
-  <a class="btn small" href="/#beta">Get started — it’s free</a>
-  <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span></span><span></span><span></span></button>
-</header>
-
-<main class="page">
-  <section class="about-hero log" aria-labelledby="log-title">
-    <h1 class="big" id="log-title" data-wrong="Chnagelog.">Changelog.</h1>
-    <p class="lead">Everything we’ve changed, newest first. If it touches what Repeit™ sends anywhere, we say so in bold.</p>
-    <section class="release"><span class="mono">Beta · version 0.4.3 (build 15)</span>
-      <ul>
-        <li>Auto-fix is now part of the licence, with the 30-day trial. Spelling underlines, dictation and Today stay free.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.4.2 (build 14)</span>
-      <ul>
-        <li>The selection button now shows when you drag backwards from the end of a message in Teams and other Chrome-based apps.</li>
-        <li>The card on an auto-fixed word no longer flickers in apps like Claude, so Undo is easy to click.</li>
-        <li><b>Usage counts now include how often auto-fix fixed a word or was undone, and when you switch auto-fix off. Counts only, never your text. Turn them off in Settings → Privacy.</b></li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.4.1 (build 13)</span>
-      <ul>
-        <li>Auto-fix only touches words you typed. Pasted text and text a page fills in are left alone.</li>
-        <li>Auto-fix never acts while you have text selected, and never moves your selection.</li>
-        <li>Backspace straight after a fix puts your own word back, in Chrome-based apps too, without selecting anything.</li>
-        <li>The first fix after launch is no longer slow.</li>
-        <li>Buy and Renew in the app open repeit.com, so you can see the prices before you pay.</li>
-        <li>Quitting is quick even when our server doesn’t answer.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.4.0 (build 10)</span>
-      <ul>
-        <li>New: Repeit fixes obvious typos as you type, in Chrome, Slack, Teams and other apps too. Never names or words you might have meant. Switch it off in Settings → Check as I type.</li>
-        <li>The card closes the moment you press Replace, even if Enter sends the message straight away.</li>
-        <li>Each button on the card shows its shortcut.</li>
-        <li>The selection card never hangs while the writing model is busy.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.3.1 (build 9)</span>
-      <ul>
-        <li>Underlines hide while you scroll and come back under their words.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.3.0 (builds 6–8)</span>
-      <ul>
-        <li>The selection button works in Mail and Teams.</li>
-        <li>Dragging to select now shows the selection button once you let go.</li>
-        <li>Settings… in the menu bar opens Settings.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · version 0.3.0 (build 5)</span>
-      <ul>
-        <li>Your 30-day trial starts by itself the first time Repeit can reach the internet. No button, no card.</li>
-        <li>After the trial, dictation, spelling underlines and autocorrect stay free. Proofread, rewrite and Fix all need a licence.</li>
-        <li><b>Usage counts are now linked to your device’s ID (and your licence key once you buy). They never include your text. Turn them off in Settings → Privacy.</b></li>
-        <li>⌘Q and the close button put Repeit away in the menu bar, where it keeps working. Quit is in the menu bar icon’s menu.</li>
-        <li>Long selections scroll in the card instead of being cut off.</li>
-        <li>Safer Proofread in Word: after ⌘A in a long document, Repeit no longer offers to replace text it can’t fully see.</li>
-        <li>Comes as a .dmg, with an Applications shortcut and a short “How to open Repeit” note.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · early builds</span>
-      <ul>
-        <li>The pill says “Cancelled” when you press Esc, instead of just vanishing.</li>
-        <li>Menu bar status: “Repeit is on” or “Repeit is paused”.</li>
-        <li>A quiet mic gets its own mic-off icon, not a generic warning.</li>
-        <li>“Dismiss” is now “Keep mine” on suggestion cards.</li>
-        <li>Licence screen rebuilt: trial, licensed, expired (with Renew) and more.</li>
-        <li>Removed an old daily limit on rewrites. There is no daily cap.</li>
-        <li>Lifetime licences are supported.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · early builds</span>
-      <ul>
-        <li>Esc cancels a dictation and throws it away.</li>
-        <li>A quick accidental tap no longer starts hands-free dictation.</li>
-        <li>Warning when your mic has been too quiet for a while.</li>
-        <li>Pause from the menu bar: 1 hour, until tomorrow, or in this app.</li>
-        <li>Never checks To/Cc/Bcc or search boxes. New Block list in Settings.</li>
-        <li>Squiggles wait until you’ve written three words.</li>
-        <li>Report a problem from the menu bar.</li>
-        <li>Settings → Licence: activate, deactivate, works offline.</li>
-      </ul>
-    </section>
-    <section class="release"><span class="mono">Beta · early builds</span>
-      <ul>
-        <li>Hold or double-tap Right Command to dictate.</li>
-        <li>Double-tap ⌥ to accept a suggestion.</li>
-        <li>Dictation stops hearing “licence” as “life insurance”.</li>
-        <li>When Repeit has to use the clipboard, it tells you why.</li>
-      </ul>
-    </section>
-  </section>
+<header class="nav"><a class="logo" href="/" aria-label="Repeit home"> <img class="on-light" src="assets/wordmark-ink.svg" alt="Repeit"> <img class="on-dark" src="assets/wordmark-paper.svg" alt="Repeit"> </a><nav class="links mono" id="site-menu" aria-label="Pages"><a href="features.html">Features</a> <a href="business.html">Business</a> <a href="buy.html">Pricing</a> <a href="about.html">About</a> <a class="menu-only" href="/#beta">Get started — it’s free</a></nav><span class="spacer"></span> <button class="theme" id="theme" type="button" aria-label="Switch light or dark">☾</button> <a class="btn small" href="/#beta">Get started — it’s free</a> <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span></span><span></span><span></span></button></header>
+<main class="page"><section class="about-hero log" aria-labelledby="log-title"><h1 class="big" id="log-title" data-wrong="Chnagelog.">Changelog.</h1>
+<p class="lead">Everything we’ve changed, newest first. If it touches what Repeit™ sends anywhere, we say so in bold.</p>
+<section class="release"><span class="mono">Mac · version 0.17.0 · December 2026</span><ul><li>Pausing to think no longer brings up the quiet mic message.</li>
+<li>Right Command shortcuts, like Right Command + C, no longer start dictation.</li>
+<li>Opening Repeit from the installer offers to move it to Applications, and only one copy runs.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac · version 0.16.2 · December 2026</span><ul><li>Dictation is much faster: your words appear in about a second.</li>
+<li>Your words are never pasted into something else you’ve started typing.</li>
+<li>The pill tells you when it’s still writing.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac · version 0.16.0 · December 2026</span><ul><li>More accurate dictation by default.</li>
+<li>Setup shows its progress.</li>
+<li>The pill is there on every desktop.</li>
+<li>Long notes open faster.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac and Windows · version 0.15.0 · December 2026</span><ul><li>New: keep the pill on screen and click it to talk. Turn it on in Settings → Dictation.</li>
+<li>Clicking the pill no longer interrupts what you’re typing.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac and Windows · version 0.14.0 · December 2026</span><ul><li>One small dictation pill, with no settings to choose between.</li>
+<li>If your words can’t be typed where you are, they stay on the clipboard, ready to paste.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac and Windows · version 0.13 · December 2026</span><ul><li>Fewer wrong suggestions, and Repeit knows many more town names.</li>
+<li>It catches more typos, and puts words like OK and UK in capitals.</li>
+<li>Setup tells you when a download gets stuck.</li>
+<li>Much less battery use when the window is hidden.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Mac · version 0.12.0 · December 2026</span><ul><li>Suggestions fit what you mean, and Fix all changes only the wrong words.</li>
+<li><b>Repeit for Mac now updates itself. Once a day it asks GitHub whether there’s a newer version. Nothing about you or your text is sent.</b></li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.4.3 (build 15)</span><ul><li>Auto-fix is now part of the licence, with the 30-day trial. Spelling underlines, dictation and Today stay free.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.4.2 (build 14)</span><ul><li>The selection button now shows when you drag backwards from the end of a message in Teams and other Chrome-based apps.</li>
+<li>The card on an auto-fixed word no longer flickers in apps like Claude, so Undo is easy to click.</li>
+<li><b>Usage counts now include how often auto-fix fixed a word or was undone, and when you switch auto-fix off. Counts only, never your text. Turn them off in Settings → Privacy.</b></li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.4.1 (build 13)</span><ul><li>Auto-fix only touches words you typed. Pasted text and text a page fills in are left alone.</li>
+<li>Auto-fix never acts while you have text selected, and never moves your selection.</li>
+<li>Backspace straight after a fix puts your own word back, in Chrome-based apps too, without selecting anything.</li>
+<li>The first fix after launch is no longer slow.</li>
+<li>Buy and Renew in the app open repeit.com, so you can see the prices before you pay.</li>
+<li>Quitting is quick even when our server doesn’t answer.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.4.0 (build 10)</span><ul><li>New: Repeit fixes obvious typos as you type, in Chrome, Slack, Teams and other apps too. Never names or words you might have meant. Switch it off in Settings → Check as I type.</li>
+<li>The card closes the moment you press Replace, even if Enter sends the message straight away.</li>
+<li>Each button on the card shows its shortcut.</li>
+<li>The selection card never hangs while the writing model is busy.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.3.1 (build 9)</span><ul><li>Underlines hide while you scroll and come back under their words.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.3.0 (builds 6–8)</span><ul><li>The selection button works in Mail and Teams.</li>
+<li>Dragging to select now shows the selection button once you let go.</li>
+<li>Settings… in the menu bar opens Settings.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · version 0.3.0 (build 5)</span><ul><li>Your 30-day trial starts by itself the first time Repeit can reach the internet. No button, no card.</li>
+<li>After the trial, dictation, spelling underlines and autocorrect stay free. Proofread, rewrite and Fix all need a licence.</li>
+<li><b>Usage counts are now linked to your device’s ID (and your licence key once you buy). They never include your text. Turn them off in Settings → Privacy.</b></li>
+<li>⌘Q and the close button put Repeit away in the menu bar, where it keeps working. Quit is in the menu bar icon’s menu.</li>
+<li>Long selections scroll in the card instead of being cut off.</li>
+<li>Safer Proofread in Word: after ⌘A in a long document, Repeit no longer offers to replace text it can’t fully see.</li>
+<li>Comes as a .dmg, with an Applications shortcut and a short “How to open Repeit” note.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · early builds</span><ul><li>The pill says “Cancelled” when you press Esc, instead of just vanishing.</li>
+<li>Menu bar status: “Repeit is on” or “Repeit is paused”.</li>
+<li>A quiet mic gets its own mic-off icon, not a generic warning.</li>
+<li>“Dismiss” is now “Keep mine” on suggestion cards.</li>
+<li>Licence screen rebuilt: trial, licensed, expired (with Renew) and more.</li>
+<li>Removed an old daily limit on rewrites. There is no daily cap.</li>
+<li>Lifetime licences are supported.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · early builds</span><ul><li>Esc cancels a dictation and throws it away.</li>
+<li>A quick accidental tap no longer starts hands-free dictation.</li>
+<li>Warning when your mic has been too quiet for a while.</li>
+<li>Pause from the menu bar: 1 hour, until tomorrow, or in this app.</li>
+<li>Never checks To/Cc/Bcc or search boxes. New Block list in Settings.</li>
+<li>Squiggles wait until you’ve written three words.</li>
+<li>Report a problem from the menu bar.</li>
+<li>Settings → Licence: activate, deactivate, works offline.</li>
+</ul>
+</section>
+<section class="release"><span class="mono">Beta · early builds</span><ul><li>Hold or double-tap Right Command to dictate.</li>
+<li>Double-tap ⌥ to accept a suggestion.</li>
+<li>Dictation stops hearing “licence” as “life insurance”.</li>
+<li>When Repeit has to use the clipboard, it tells you why.</li>
+</ul>
+</section>
+</section>
 </main>
-
-<footer>
-  <span class="made">Made with typos, fixed with Repeit.</span>
-  <span class="company">© 2026 Design Definition Limited · Company 15183622, registered in England and Wales · 27 Old Gloucester Street, London WC1N 3AX</span>
-  <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
-</footer>
+<footer><span class="made">Made with typos, fixed with Repeit.</span> <span class="company">© 2026 Design Definition Limited · Company 15183622, registered in England and Wales · 27 Old Gloucester Street, London WC1N 3AX</span><nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav></footer>
 
 <script src="assets/consent.js?v=3"></script>
 <script src="assets/play/about.js?v=2"></script>

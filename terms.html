@@ -44,128 +44,94 @@
   .todo { background: var(--warn-soft); color: var(--warn-ink); border-radius: 6px; padding: 1px 7px; font-weight: 700; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
-  footer nav a { margin-right: 16px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .summary { background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 18px 20px 4px; margin: 0 0 28px; box-shadow: 4px 4px 0 var(--ink); }
   h3 { font-size: 17px; margin: 20px 0 6px; }
   ul, ol { margin: 0 0 16px; padding-left: 22px; } li { margin: 0 0 8px; }
   table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 15px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-weight: 700; } code { font-size: 14px; }
+  th { font-weight: 700; } code { font-size: 14px; overflow-wrap: anywhere; }
+  @media (max-width: 480px) { th, td { padding: 8px 5px; } }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a href="/" aria-label="Repeit home">
-      <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit">
-      <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit">
-    </a>
-  </div>
+<header><div class="wrap"><a href="/" aria-label="Repeit home"> <img class="only-light" src="assets/wordmark-ink.svg" alt="Repeit"> <img class="only-dark" src="assets/wordmark-paper.svg" alt="Repeit"> </a></div>
 </header>
-
-<main>
-  <div class="wrap legal">
-    <h1>Terms</h1>
-    <!-- Set to the day this version is published (brief 08). -->
-    <p class="updated">Last updated: 13 December 2026</p>
-
-    <div class="summary">
-      <p><strong>The short version.</strong> You can use Repeit™ on your own devices. What you write and say stays yours and stays on your device. You must not copy, take apart, reverse engineer or resell Repeit, its code, its models or its settings, or use it to build a competing product. If you buy a licence, it covers up to 3 devices (you can add more), either for a year (Yearly) or for good with 4 years of updates (Pay once), with a 14-day refund.</p>
-      <p>The full terms are below. They are a legal agreement between you and us, so please read them.</p>
-    </div>
-
-    <h2 id="who">1. Who we are</h2>
-    <p>Repeit and repeit.com are made by <strong>Design Definition Limited</strong>, a private limited company registered in England and Wales (company number 15183622), with its registered office at 27 Old Gloucester Street, London, WC1N 3AX (“we”, “us”, “our”). You can reach us at <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
-    <p>“<strong>Repeit</strong>” means our app for dictation and writing help on any platform, including its updates, licence keys, documentation, and the files it downloads to work (such as speech and writing model files, prompts, word lists and settings). “<strong>The website</strong>” means repeit.com. Our name is spelled “Repeit” on purpose.</p>
-
-    <h2 id="agreement">2. Agreeing to these terms</h2>
-    <p>By downloading, installing or using Repeit, or by using the website, you agree to these terms and to our <a href="privacy.html">privacy notice</a>. If you use Repeit for an organisation, you confirm you can accept these terms for it. If you don’t agree, please don’t use Repeit.</p>
-
-    <h2 id="licence">3. Your licence to use Repeit</h2>
-    <p>We <strong>licence</strong> Repeit to you; we don’t sell it. As long as you follow these terms, we give you a personal, non-exclusive, non-transferable, revocable right to install and use Repeit:</p>
-    <ul>
-      <li><strong>Free features</strong> (dictation, spelling underlines and Today): on your own devices, for as long as we offer them.</li>
-      <li><strong>Free trial</strong>: one 30-day trial of the paid features per device. It starts by itself the first time Repeit can reach the internet; there’s no button to press. To do that, Repeit registers your device’s ID with our server, so reinstalling on the same device doesn’t start a new trial. It never includes anything you write or say.</li>
-      <li><strong>Yearly licence</strong>: on up to <strong>3 devices</strong> at a time, for one year from when you bought it.</li>
-      <li><strong>Pay once licence</strong>: on up to <strong>3 devices</strong> at a time, for good. It includes every update released in the 4 years after you bought it (see section 8). Versions released after those 4 years need renewed updates. A Pay once licence bought before 2 December 2026 keeps the 5 years it was sold with.</li>
-      <li><strong>Extra devices</strong>: you can buy <strong>as many extra devices</strong> as you need for a key you already have, in one purchase or several. An extra device bought for a Yearly licence ends when that licence’s year ends. One bought for a Pay once licence lasts as long as that licence and gets the same updates. Extra devices are for the same person as the key, and they have the same 14-day refund. If you’re refunded for a purchase of extra devices, the same number of devices most recently added to the key go back to the free plan.</li>
-      <li>You can move a licence to another device by using “Deactivate this device” in Settings.</li>
-    </ul>
-    <p>Each licence key is for one person, or one named user in an organisation. Licence keys must not be shared, published, sold or transferred.</p>
-
-    <h2 id="restrictions">4. What you must not do</h2>
-    <p>Repeit took a lot of work. To protect it, you must not, and must not help or allow anyone else to:</p>
-    <ol>
-      <li><strong>Copy</strong> Repeit, or any part of it, except installing it on your own devices as section 3 allows.</li>
-      <li><strong>Reverse engineer, decompile, disassemble, decrypt or unpack</strong> Repeit, or try to work out its source code, structure, algorithms, or how it works inside.</li>
-      <li><strong>Extract, copy or reuse</strong> the model files, model settings, prompts, instructions, rules, word lists, dictionaries, meaning-guard logic, configuration or other data that Repeit contains or downloads, or use them outside Repeit.</li>
-      <li><strong>Modify, translate or adapt</strong> Repeit, or make anything based on it (a “derivative work”).</li>
-      <li><strong>Get around</strong> licence keys, trial limits, device limits, activation, updates or any security or protection in Repeit, or share ways to do so.</li>
-      <li><strong>Rent, lease, lend, sell, resell, sublicense, distribute or host</strong> Repeit, or offer it as a service to others.</li>
-      <li><strong>Use Repeit, its outputs or its behaviour to build, train, fine-tune, test or improve</strong> a product, service or AI model that competes with Repeit.</li>
-      <li><strong>Copy the website</strong>: its code, design, animations, text or images, or scrape it with automated tools, except your browser displaying it normally and search engines indexing it.</li>
-      <li><strong>Remove or hide</strong> any copyright, trade mark or other notice in Repeit or on the website.</li>
-      <li><strong>Use Repeit</strong> to break the law or anyone else’s rights.</li>
-    </ol>
-    <p>These limits apply as far as the law allows. Some laws give you a right to do certain things that can’t be taken away by a contract (for example, limited rights under the UK Copyright, Designs and Patents Act 1988 to make Repeit work with other software). If you think such a right applies, you must first ask us at <a href="mailto:support@repeit.com">support@repeit.com</a>. We’ll give you the information you need where the law requires it. Any information you get that way may only be used for that purpose, and must not be shared or used to make a product like Repeit.</p>
-
-    <h2 id="open-source">5. Open-source parts</h2>
-    <p>Repeit includes some open-source software and openly licensed model files (for example, speech recognition based on Whisper, and a writing model from the Qwen family). Each of those parts is covered by its own licence, which you can see in Repeit (Settings → About). Nothing in these terms limits the rights those licences give you <em>to those parts</em>. Everything else is ours and covered by these terms. That includes Repeit’s own code, design, interface, brand, and the way we choose, set up, combine, prompt and tune those parts.</p>
-
-    <h2 id="ip">6. Who owns what</h2>
-    <p><strong>We own Repeit and the website</strong>, including the code, design, animations, text, the names “Repeat” and “Repeit”, the squiggle and logos, and all related intellectual property. You get only the licence in section 3. We keep every right we don’t expressly give you.</p>
-    <p><strong>You own what you write and say.</strong> Repeit processes it on your device. We don’t receive it, so we don’t claim any rights in it.</p>
-    <p><strong>Feedback.</strong> If you send us ideas or suggestions, we may use them freely, without owing you anything.</p>
-
-    <h2 id="providers">7. Optional AI providers</h2>
-    <p>If you choose to connect your own account with another AI provider (such as Anthropic or OpenAI) or your own server, Repeit sends text there only when you ask it to. That provider’s own terms and privacy policy apply to what you send, and you are responsible for your account and its costs.</p>
-
-    <h2 id="usage">7a. Usage information</h2>
-    <p>Repeit sends counts of how you use it, like words dictated, fixes made, and how often auto-fix fixed a typo or was undone. We never send your text; it all stays on your device. If you also switch on “Also share words” (it’s off unless you do), Repeit sends single words it underlined or you corrected, never a sentence. These counts are linked to your device’s ID, and to your licence key once you’ve bought one, so we can see how Repeit is used and fix problems. Sharing is on from the first launch. You can turn it off any time in Settings → Privacy, and sending stops. Our <a href="privacy.html#in-the-app">privacy notice</a> says what we keep and for how long.</p>
-
-    <h2 id="buying">8. Buying a licence</h2>
-    <ul>
-      <li><strong>Paddle sells it.</strong> Licences are sold by our reseller, Paddle.com, the merchant of record. Paddle handles payment, invoices, sales tax and VAT. Paddle’s buyer terms also apply to your purchase.</li>
-      <li><strong>Price.</strong> The price is shown before you pay: Yearly is £39, €45 or $49 for a year, and Pay once is £119, €135 or $149, once. VAT is included in the UK and EU.</li>
-      <li><strong>Your key.</strong> You get a licence key on screen and by email. Keep it safe.</li>
-      <li><strong>No automatic renewal.</strong> A Yearly licence is a one-off purchase for its year and doesn’t renew automatically. When it ends, the paid features switch off, and dictation, spelling underlines, Today and your data keep working. You can buy a new licence at any time.</li>
-      <li><strong>Pay once.</strong> You keep the paid features for good in every version of Repeit released within 4 years of your purchase. Nothing you have switches off. A version released after those 4 years treats your updates as ended: its paid features need renewed updates, and you can keep using the last version from your 4 years. Free features keep working either way.</li>
-      <li><strong>New features.</strong> A licence covers the paid features of the plan you bought, and updates to them. We may later offer new features as a separate plan or add-on (for example, a Pro plan). Those aren’t included in an existing licence, Yearly or Pay once, and are paid for separately. We’ll always say which plan a feature belongs to before you buy.</li>
-      <li id="refunds"><strong>14-day refund.</strong> You can ask for a full refund within 14 days of buying, for any reason. Email <a href="mailto:support@repeit.com">support@repeit.com</a> or use your Paddle receipt. This doesn’t affect your other legal rights as a consumer. See our <a href="refund.html">refund policy</a>.</li>
-    </ul>
-
-    <h2 id="beta">9. Beta and early versions</h2>
-    <p>Some versions of Repeit are early (“beta”) versions. They may have bugs, change, or stop working, and may not be notarised by Apple or signed by Microsoft yet. Keep your own copies of anything important.</p>
-
-    <h2 id="updates">10. Updates and changes</h2>
-    <p>We may update Repeit to fix problems, improve it or keep it secure, and we may change or stop features. We won’t take away a paid feature you have already paid for during your licence period (for Pay once, in the versions your updates cover) without offering a fair refund. We may change these terms; the date at the top will change, and we’ll tell licence holders about important changes before they apply.</p>
-
-    <h2 id="ending">11. Ending the licence</h2>
-    <p>You can stop using Repeit at any time. We may suspend or end your licence, and deactivate your licence key, if you seriously or repeatedly break these terms, especially section 4. When the licence ends you must stop using Repeit and delete it. Sections 4, 6, 12, 13 and 14 still apply after it ends.</p>
-
-    <h2 id="enforcement">12. Protecting Repeit</h2>
-    <p>Repeit may use technical protections, such as licence checks, signed builds and measures that make copying or reverse engineering harder. You must not interfere with them. Breaking section 4 could cause us harm that money alone can’t put right, so we may ask a court to stop it (for example with an injunction), as well as claiming damages and costs, and we may report unlawful copying to the platforms where it appears.</p>
-
-    <h2 id="liability">13. Our responsibility to you</h2>
-    <p>Repeit is a writing tool. Please check important text before you send it. We provide Repeit with reasonable care and skill. Beyond that, and as far as the law allows, we provide it “as is” and don’t promise it will be error-free or suit every purpose.</p>
-    <p><strong>If you are a consumer</strong>, you have legal rights (for example, under the UK Consumer Rights Act 2015) that these terms don’t affect. We are responsible for loss you suffer that is a foreseeable result of us breaking these terms or not using reasonable care. We aren’t responsible for loss that wasn’t foreseeable, or for business losses.</p>
-    <p><strong>If you use Repeit for business</strong>, we aren’t liable for loss of profit, revenue, business, data or goodwill, or for indirect loss. Our total liability is limited to the amount you paid us for Repeit in the 12 months before the claim, or £100 if that is higher.</p>
-    <p>Nothing in these terms limits liability for death or personal injury caused by negligence, for fraud, or for anything else the law doesn’t allow to be limited.</p>
-
-    <h2 id="law">14. Law and disputes</h2>
-    <p>These terms are governed by the law of England and Wales, and the courts of England and Wales can hear disputes. If you are a consumer living in Scotland, Northern Ireland or the EU, you can also bring a claim in your local courts and keep the protections of your local law. Please contact us first at <a href="mailto:support@repeit.com">support@repeit.com</a>; most things can be sorted out quickly.</p>
-
-    <h2 id="misc">15. Other things</h2>
-    <p>If a court decides part of these terms can’t be enforced, the rest still applies. If we don’t enforce something straight away, we can still do it later. You can’t transfer your rights under these terms without our agreement. These terms, the privacy notice and Paddle’s buyer terms are the whole agreement about Repeit.</p>
-  </div>
+<main><div class="wrap legal"><h1>Terms</h1>
+<p class="updated">Last updated: 13 December 2026</p>
+<div class="summary"><p><strong>The short version.</strong> You can use Repeit™ on your own devices. What you write and say stays yours and stays on your device. You must not copy, take apart, reverse engineer or resell Repeit, its code, its models or its settings, or use it to build a competing product. If you buy a licence, it covers up to 3 devices (you can add more), either for a year (Yearly) or for good with 4 years of updates (Pay once), with a 14-day refund.</p>
+<p>The full terms are below. They are a legal agreement between you and us, so please read them.</p>
+</div>
+<h2 id="who">1. Who we are</h2>
+<p>Repeit and repeit.com are made by <strong>Design Definition Limited</strong>, a private limited company registered in England and Wales (company number 15183622), with its registered office at 27 Old Gloucester Street, London, WC1N 3AX (“we”, “us”, “our”). You can reach us at <a href="mailto:support@repeit.com">support@repeit.com</a>.</p>
+<p>“<strong>Repeit</strong>” means our app for dictation and writing help on any platform, including its updates, licence keys, documentation, and the files it downloads to work (such as speech and writing model files, prompts, word lists and settings). “<strong>The website</strong>” means repeit.com. Our name is spelled “Repeit” on purpose.</p>
+<h2 id="agreement">2. Agreeing to these terms</h2>
+<p>By downloading, installing or using Repeit, or by using the website, you agree to these terms and to our <a href="privacy.html">privacy notice</a>. If you use Repeit for an organisation, you confirm you can accept these terms for it. If you don’t agree, please don’t use Repeit.</p>
+<h2 id="licence">3. Your licence to use Repeit</h2>
+<p>We <strong>licence</strong> Repeit to you; we don’t sell it. As long as you follow these terms, we give you a personal, non-exclusive, non-transferable, revocable right to install and use Repeit:</p>
+<ul><li><strong>Free features</strong> (dictation, spelling underlines and Today): on your own devices, for as long as we offer them.</li>
+<li><strong>Free trial</strong>: one 30-day trial of the paid features per device. It starts by itself the first time Repeit can reach the internet; there’s no button to press. To do that, Repeit registers your device’s ID with our server, so reinstalling on the same device doesn’t start a new trial. It never includes anything you write or say.</li>
+<li><strong>Yearly licence</strong>: on up to <strong>3 devices</strong> at a time, for one year from when you bought it.</li>
+<li><strong>Pay once licence</strong>: on up to <strong>3 devices</strong> at a time, for good. It includes every update released in the 4 years after you bought it (see section 8). Versions released after those 4 years need renewed updates. A Pay once licence bought before 2 December 2026 keeps the 5 years it was sold with.</li>
+<li><strong>Extra devices</strong>: you can buy <strong>as many extra devices</strong> as you need for a key you already have, in one purchase or several. An extra device bought for a Yearly licence ends when that licence’s year ends. One bought for a Pay once licence lasts as long as that licence and gets the same updates. Extra devices are for the same person as the key, and they have the same 14-day refund. If you’re refunded for a purchase of extra devices, the same number of devices most recently added to the key go back to the free plan.</li>
+<li>You can move a licence to another device by using “Deactivate this device” in Settings.</li>
+</ul>
+<p>Each licence key is for one person, or one named user in an organisation. Licence keys must not be shared, published, sold or transferred.</p>
+<h2 id="restrictions">4. What you must not do</h2>
+<p>Repeit took a lot of work. To protect it, you must not, and must not help or allow anyone else to:</p>
+<ol><li><strong>Copy</strong> Repeit, or any part of it, except installing it on your own devices as section 3 allows.</li>
+<li><strong>Reverse engineer, decompile, disassemble, decrypt or unpack</strong> Repeit, or try to work out its source code, structure, algorithms, or how it works inside.</li>
+<li><strong>Extract, copy or reuse</strong> the model files, model settings, prompts, instructions, rules, word lists, dictionaries, meaning-guard logic, configuration or other data that Repeit contains or downloads, or use them outside Repeit.</li>
+<li><strong>Modify, translate or adapt</strong> Repeit, or make anything based on it (a “derivative work”).</li>
+<li><strong>Get around</strong> licence keys, trial limits, device limits, activation, updates or any security or protection in Repeit, or share ways to do so.</li>
+<li><strong>Rent, lease, lend, sell, resell, sublicense, distribute or host</strong> Repeit, or offer it as a service to others.</li>
+<li><strong>Use Repeit, its outputs or its behaviour to build, train, fine-tune, test or improve</strong> a product, service or AI model that competes with Repeit.</li>
+<li><strong>Copy the website</strong>: its code, design, animations, text or images, or scrape it with automated tools, except your browser displaying it normally and search engines indexing it.</li>
+<li><strong>Remove or hide</strong> any copyright, trade mark or other notice in Repeit or on the website.</li>
+<li><strong>Use Repeit</strong> to break the law or anyone else’s rights.</li>
+</ol>
+<p>These limits apply as far as the law allows. Some laws give you a right to do certain things that can’t be taken away by a contract (for example, limited rights under the UK Copyright, Designs and Patents Act 1988 to make Repeit work with other software). If you think such a right applies, you must first ask us at <a href="mailto:support@repeit.com">support@repeit.com</a>. We’ll give you the information you need where the law requires it. Any information you get that way may only be used for that purpose, and must not be shared or used to make a product like Repeit.</p>
+<h2 id="open-source">5. Open-source parts</h2>
+<p>Repeit includes some open-source software and openly licensed model files (for example, speech recognition based on Whisper, and a writing model from the Qwen family). Each of those parts is covered by its own licence, which you can see in Repeit (Settings → About). Nothing in these terms limits the rights those licences give you <em>to those parts</em>. Everything else is ours and covered by these terms. That includes Repeit’s own code, design, interface, brand, and the way we choose, set up, combine, prompt and tune those parts.</p>
+<h2 id="ip">6. Who owns what</h2>
+<p><strong>We own Repeit and the website</strong>, including the code, design, animations, text, the names “Repeat” and “Repeit”, the squiggle and logos, and all related intellectual property. You get only the licence in section 3. We keep every right we don’t expressly give you.</p>
+<p><strong>You own what you write and say.</strong> Repeit processes it on your device. We don’t receive it, so we don’t claim any rights in it.</p>
+<p><strong>Feedback.</strong> If you send us ideas or suggestions, we may use them freely, without owing you anything.</p>
+<h2 id="providers">7. Optional AI providers</h2>
+<p>If you choose to connect your own account with another AI provider (such as Anthropic or OpenAI) or your own server, Repeit sends text there only when you ask it to. That provider’s own terms and privacy policy apply to what you send, and you are responsible for your account and its costs.</p>
+<h2 id="usage">7a. Usage information</h2>
+<p>Repeit sends counts of how you use it, like words dictated, fixes made, and how often auto-fix fixed a typo or was undone. We never send your text; it all stays on your device. If you also switch on “Also share words” (it’s off unless you do), Repeit sends single words it underlined or you corrected, never a sentence. These counts are linked to your device’s ID, and to your licence key once you’ve bought one, so we can see how Repeit is used and fix problems. Sharing is on from the first launch. You can turn it off any time in Settings → Privacy, and sending stops. Our <a href="privacy.html#in-the-app">privacy notice</a> says what we keep and for how long.</p>
+<h2 id="buying">8. Buying a licence</h2>
+<ul><li><strong>Paddle sells it.</strong> Licences are sold by our reseller, Paddle.com, the merchant of record. Paddle handles payment, invoices, sales tax and VAT. Paddle’s buyer terms also apply to your purchase.</li>
+<li><strong>Price.</strong> The price is shown before you pay: Yearly is £39, €45 or $49 for a year, and Pay once is £119, €135 or $149, once. VAT is included in the UK and EU.</li>
+<li><strong>Your key.</strong> You get a licence key on screen and by email. Keep it safe.</li>
+<li><strong>No automatic renewal.</strong> A Yearly licence is a one-off purchase for its year and doesn’t renew automatically. When it ends, the paid features switch off, and dictation, spelling underlines, Today and your data keep working. You can buy a new licence at any time.</li>
+<li><strong>Pay once.</strong> You keep the paid features for good in every version of Repeit released within 4 years of your purchase. Nothing you have switches off. A version released after those 4 years treats your updates as ended: its paid features need renewed updates, and you can keep using the last version from your 4 years. Free features keep working either way.</li>
+<li><strong>New features.</strong> A licence covers the paid features of the plan you bought, and updates to them. We may later offer new features as a separate plan or add-on (for example, a Pro plan). Those aren’t included in an existing licence, Yearly or Pay once, and are paid for separately. We’ll always say which plan a feature belongs to before you buy.</li>
+<li id="refunds"><strong>14-day refund.</strong> You can ask for a full refund within 14 days of buying, for any reason. Email <a href="mailto:support@repeit.com">support@repeit.com</a> or use your Paddle receipt. This doesn’t affect your other legal rights as a consumer. See our <a href="refund.html">refund policy</a>.</li>
+</ul>
+<h2 id="beta">9. Beta and early versions</h2>
+<p>Some versions of Repeit are early (“beta”) versions. They may have bugs, change, or stop working, and may not be notarised by Apple or signed by Microsoft yet. Keep your own copies of anything important.</p>
+<h2 id="updates">10. Updates and changes</h2>
+<p>We may update Repeit to fix problems, improve it or keep it secure, and we may change or stop features. We won’t take away a paid feature you have already paid for during your licence period (for Pay once, in the versions your updates cover) without offering a fair refund. We may change these terms; the date at the top will change, and we’ll tell licence holders about important changes before they apply.</p>
+<h2 id="ending">11. Ending the licence</h2>
+<p>You can stop using Repeit at any time. We may suspend or end your licence, and deactivate your licence key, if you seriously or repeatedly break these terms, especially section 4. When the licence ends you must stop using Repeit and delete it. Sections 4, 6, 12, 13 and 14 still apply after it ends.</p>
+<h2 id="enforcement">12. Protecting Repeit</h2>
+<p>Repeit may use technical protections, such as licence checks, signed builds and measures that make copying or reverse engineering harder. You must not interfere with them. Breaking section 4 could cause us harm that money alone can’t put right, so we may ask a court to stop it (for example with an injunction), as well as claiming damages and costs, and we may report unlawful copying to the platforms where it appears.</p>
+<h2 id="liability">13. Our responsibility to you</h2>
+<p>Repeit is a writing tool. Please check important text before you send it. We provide Repeit with reasonable care and skill. Beyond that, and as far as the law allows, we provide it “as is” and don’t promise it will be error-free or suit every purpose.</p>
+<p><strong>If you are a consumer</strong>, you have legal rights (for example, under the UK Consumer Rights Act 2015) that these terms don’t affect. We are responsible for loss you suffer that is a foreseeable result of us breaking these terms or not using reasonable care. We aren’t responsible for loss that wasn’t foreseeable, or for business losses.</p>
+<p><strong>If you use Repeit for business</strong>, we aren’t liable for loss of profit, revenue, business, data or goodwill, or for indirect loss. Our total liability is limited to the amount you paid us for Repeit in the 12 months before the claim, or £100 if that is higher.</p>
+<p>Nothing in these terms limits liability for death or personal injury caused by negligence, for fraud, or for anything else the law doesn’t allow to be limited.</p>
+<h2 id="law">14. Law and disputes</h2>
+<p>These terms are governed by the law of England and Wales, and the courts of England and Wales can hear disputes. If you are a consumer living in Scotland, Northern Ireland or the EU, you can also bring a claim in your local courts and keep the protections of your local law. Please contact us first at <a href="mailto:support@repeit.com">support@repeit.com</a>; most things can be sorted out quickly.</p>
+<h2 id="misc">15. Other things</h2>
+<p>If a court decides part of these terms can’t be enforced, the rest still applies. If we don’t enforce something straight away, we can still do it later. You can’t transfer your rights under these terms without our agreement. These terms, the privacy notice and Paddle’s buyer terms are the whole agreement about Repeit.</p>
+</div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span>
-    <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
-  </div>
+<footer><div class="wrap"><span>Repeit. © 2026 Design Definition Limited, company 15183622, registered in England and Wales.</span><nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="business.html">Business</a><a href="buy.html">Pricing</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="install.html">Install help</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav></div>
 </footer>
+
 <script src="assets/consent.js?v=3"></script>
 </body>
 </html>
